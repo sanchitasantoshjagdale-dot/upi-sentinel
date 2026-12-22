@@ -1,0 +1,11 @@
+transaction_id,user_id,amount,time,new_beneficiary,new_device,location,transactions_in_5_min,fraud
+TXN001,U101,500,10:30,No,No,Pune,1,0
+TXN002,U101,800,11:00,No,No,Pune,2,0
+TXN003,U102,25000,22:30,Yes,Yes,Mumbai,8,1
+TXN004,U103,1200,14:15,No,No,Pune,1,0
+TXN005,U104,45000,02:10,Yes,Yes,Delhi,12,1
+TXN006,U101,650,12:00,No,No,Pune,1,0
+TXN007,U105,3000,18:30,Yes,No,Nashik,3,0
+TXN008,U106,50000,01:45,Yes,Yes,Unknown,15,1
+TXN009,U103,900,16:20,No,No,Pune,2,0
+TXN010,U107,1500,13:10,No,No,Mumbai,1,0
