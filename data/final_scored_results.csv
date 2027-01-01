@@ -1,0 +1,497 @@
+transaction_id,user_id,beneficiary_id,amount,timestamp,hour,device_id,is_new_device,is_new_beneficiary,city,is_location_change,is_fraud_label,pattern_type,tx_last_60m,rule_risk_score,rule_risk_level,rule_risk_reasons,ml_is_anomaly,ml_risk_score,is_mule_flag,final_risk_score,final_risk_level,final_reasons
+TXN0183,USER_043,MERCH_016,1306.29,2026-12-01 18:00:00,18,DEV_USER_043,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,1.4,0,0.6,LOW,Normal behavior
+TXN0049,USER_027,MERCH_027,2592.51,2026-12-01 18:47:00,18,DEV_USER_027,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,35.4,0,14.2,LOW,Normal behavior
+TXN0201,USER_023,MERCH_026,897.95,2026-12-01 18:55:00,18,DEV_USER_023,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,1.2,0,0.5,LOW,Normal behavior
+TXN0360,USER_049,MERCH_035,1848.76,2026-12-01 20:29:00,20,DEV_USER_049,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,30.0,0,21.0,LOW,First-time beneficiary
+TXN0080,USER_031,MERCH_027,1204.24,2026-12-01 21:19:00,21,DEV_USER_031,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,2.9,0,1.2,LOW,Normal behavior
+TXN0258,USER_048,MERCH_016,154.52,2026-12-01 21:50:00,21,DEV_USER_048,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,20.4,0,8.2,LOW,Normal behavior
+TXN0248,USER_015,MERCH_022,258.41,2026-12-01 21:59:00,21,DEV_USER_015,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,10.1,0,4.0,LOW,Normal behavior
+TXN0387,USER_049,MERCH_015,2206.55,2026-12-01 22:08:00,22,DEV_USER_049,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,31.4,0,12.6,LOW,Normal behavior
+TXN0431,USER_023,MERCH_006,1296.05,2026-12-01 23:06:00,23,DEV_USER_023,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,17.0,0,15.8,LOW,Late-night transaction (23:00 hrs)
+TXN0099,USER_022,MERCH_032,622.93,2026-12-01 23:54:00,23,DEV_USER_022,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,14.5,0,14.8,LOW,Late-night transaction (23:00 hrs)
+TXN0136,USER_036,MERCH_008,429.7,2026-12-02 00:26:00,0,DEV_USER_036,0,1,Bengaluru,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (0:00 hrs),0,29.6,0,29.8,LOW,First-time beneficiary; Late-night transaction (0:00 hrs)
+TXN0390,USER_002,MERCH_002,688.67,2026-12-02 00:35:00,0,DEV_USER_002,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,8.1,0,12.2,LOW,Late-night transaction (0:00 hrs)
+TXN0088,USER_013,MERCH_031,768.99,2026-12-02 01:09:00,1,DEV_USER_013,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,6.1,0,11.4,LOW,Late-night transaction (1:00 hrs)
+TXN0052,USER_015,MERCH_018,517.07,2026-12-02 02:12:00,2,DEV_USER_015,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,4.5,0,10.8,LOW,Late-night transaction (2:00 hrs)
+TXN0006,USER_036,MERCH_035,460.98,2026-12-02 02:46:00,2,DEV_USER_036,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,4.0,0,10.6,LOW,Late-night transaction (2:00 hrs)
+TXN0156,USER_017,MERCH_019,566.8,2026-12-02 06:51:00,6,DEV_USER_017,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,11.4,0,4.6,LOW,Normal behavior
+TXN0485,USER_045,UNKNOWN_865,36115.45,2026-12-02 07:56:00,7,NEW_DEV_485,1,1,Mumbai,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹36,115); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",1,60.0,0,69.0,HIGH,"High transaction amount (₹36,115); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)"
+TXN0470,USER_022,UNKNOWN_116,58832.57,2026-12-02 08:06:00,8,NEW_DEV_470,1,1,Delhi,1,1,account_takeover,0,90,HIGH,"Amount ₹58,833 is >5x user avg (₹8,092); New/unrecognized device; First-time beneficiary; Unusual location (Delhi)",1,56.1,0,76.4,HIGH,"Amount ₹58,833 is >5x user avg (₹8,092); New/unrecognized device; First-time beneficiary; Unusual location (Delhi)"
+TXN0042,USER_017,MERCH_018,531.29,2026-12-02 17:40:00,17,DEV_USER_017,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,1.1,0,0.4,LOW,Normal behavior
+TXN0310,USER_003,MERCH_031,427.77,2026-12-02 18:45:00,18,DEV_USER_003,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,14.1,0,14.6,LOW,First-time beneficiary
+TXN0122,USER_005,MERCH_037,325.89,2026-12-02 18:50:00,18,DEV_USER_005,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,1.9,0,0.8,LOW,Normal behavior
+TXN0397,USER_034,MERCH_037,1945.95,2026-12-02 19:13:00,19,DEV_USER_034,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,36.3,0,23.5,LOW,First-time beneficiary
+TXN0119,USER_019,MERCH_030,597.23,2026-12-02 19:18:00,19,DEV_USER_019,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,3.0,0,1.2,LOW,Normal behavior
+TXN0011,USER_016,MERCH_006,1088.88,2026-12-02 19:56:00,19,DEV_USER_016,0,0,Delhi,0,0,normal,0,0,LOW,Normal behavior,0,4.6,0,1.8,LOW,Normal behavior
+TXN0356,USER_031,MERCH_009,479.92,2026-12-02 20:26:00,20,DEV_USER_031,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,16.4,0,15.6,LOW,First-time beneficiary
+TXN0249,USER_009,MERCH_009,1983.32,2026-12-02 20:58:00,20,DEV_USER_009,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,37.7,0,24.1,LOW,First-time beneficiary
+TXN0222,USER_038,MERCH_030,693.84,2026-12-02 21:32:00,21,DEV_USER_038,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,18.5,0,16.4,LOW,First-time beneficiary
+TXN0223,USER_003,MERCH_006,390.88,2026-12-02 21:53:00,21,DEV_USER_003,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,17.4,0,16.0,LOW,First-time beneficiary
+TXN0211,USER_026,MERCH_005,1365.69,2026-12-02 22:01:00,22,DEV_USER_026,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,8.7,0,3.5,LOW,Normal behavior
+TXN0365,USER_016,MERCH_014,616.33,2026-12-02 22:28:00,22,DEV_USER_016,0,0,Delhi,0,0,normal,0,0,LOW,Normal behavior,0,8.6,0,3.4,LOW,Normal behavior
+TXN0372,USER_030,MERCH_036,600.83,2026-12-03 00:26:00,0,DEV_USER_030,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,7.6,0,12.0,LOW,Late-night transaction (0:00 hrs)
+TXN0163,USER_029,MERCH_006,899.26,2026-12-03 01:23:00,1,DEV_USER_029,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,6.3,0,11.5,LOW,Late-night transaction (1:00 hrs)
+TXN0316,USER_047,MERCH_040,595.23,2026-12-03 01:30:00,1,DEV_USER_047,0,1,Bengaluru,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (1:00 hrs),0,26.3,0,28.5,LOW,First-time beneficiary; Late-night transaction (1:00 hrs)
+TXN0029,USER_014,MERCH_021,911.79,2026-12-03 01:47:00,1,DEV_USER_014,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,6.4,0,11.6,LOW,Late-night transaction (1:00 hrs)
+TXN0176,USER_018,MERCH_029,587.72,2026-12-03 03:23:00,3,DEV_USER_018,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,4.0,0,10.6,LOW,Late-night transaction (3:00 hrs)
+TXN0004,USER_006,MERCH_011,589.6,2026-12-03 05:07:00,5,DEV_USER_006,0,1,Hyderabad,0,0,normal,0,15,LOW,First-time beneficiary,0,15.0,0,15.0,LOW,First-time beneficiary
+TXN0018,USER_005,MERCH_016,173.89,2026-12-03 05:21:00,5,DEV_USER_005,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,19.8,0,7.9,LOW,Normal behavior
+TXN0292,USER_037,MERCH_003,555.63,2026-12-03 05:55:00,5,DEV_USER_037,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,0.7,0,0.3,LOW,Normal behavior
+TXN0398,USER_018,MERCH_018,1245.72,2026-12-03 06:04:00,6,DEV_USER_018,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,18.4,0,7.4,LOW,Normal behavior
+TXN0334,USER_035,MERCH_012,327.99,2026-12-03 06:58:00,6,DEV_USER_035,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,13.6,0,5.4,LOW,Normal behavior
+TXN0456,USER_023,UNKNOWN_314,84577.04,2026-12-03 11:55:00,11,NEW_DEV_456,1,1,Bengaluru,1,1,account_takeover,0,90,HIGH,"Amount ₹84,577 is >5x user avg (₹14,806); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)",1,72.1,0,82.8,HIGH,"Amount ₹84,577 is >5x user avg (₹14,806); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)"
+TXN0284,USER_040,MERCH_031,1204.99,2026-12-03 17:19:00,17,DEV_USER_040,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,23.5,0,18.4,LOW,First-time beneficiary
+TXN0364,USER_014,MERCH_039,286.95,2026-12-03 17:38:00,17,DEV_USER_014,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,3.7,0,1.5,LOW,Normal behavior
+TXN0118,USER_036,MERCH_039,891.78,2026-12-03 18:00:00,18,DEV_USER_036,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,17.3,0,15.9,LOW,First-time beneficiary
+TXN0150,USER_040,MERCH_019,1781.62,2026-12-03 19:40:00,19,DEV_USER_040,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,14.4,0,5.8,LOW,Normal behavior
+TXN0327,USER_046,MERCH_017,303.52,2026-12-03 21:59:00,21,DEV_USER_046,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,23.7,0,18.5,LOW,First-time beneficiary
+TXN0151,USER_048,MERCH_007,554.61,2026-12-03 22:06:00,22,DEV_USER_048,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,25.6,0,19.2,LOW,First-time beneficiary
+TXN0005,USER_039,MERCH_030,1787.17,2026-12-03 22:24:00,22,DEV_USER_039,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,15.5,0,6.2,LOW,Normal behavior
+TXN0185,USER_048,MERCH_033,564.8,2026-12-03 23:28:00,23,DEV_USER_048,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,13.0,0,14.2,LOW,Late-night transaction (23:00 hrs)
+TXN0374,USER_024,MERCH_004,2081.46,2026-12-04 00:46:00,0,DEV_USER_024,0,0,Delhi,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,35.7,0,23.3,LOW,Late-night transaction (0:00 hrs)
+TXN0275,USER_049,MERCH_026,1543.9,2026-12-04 01:08:00,1,DEV_USER_049,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,16.7,0,15.7,LOW,Late-night transaction (1:00 hrs)
+TXN0410,USER_036,MERCH_025,1442.69,2026-12-04 01:38:00,1,DEV_USER_036,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,14.3,0,14.7,LOW,Late-night transaction (1:00 hrs)
+TXN0231,USER_022,MERCH_023,405.1,2026-12-04 01:42:00,1,DEV_USER_022,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,5.2,0,11.1,LOW,Late-night transaction (1:00 hrs)
+TXN0087,USER_042,MERCH_002,370.12,2026-12-04 04:41:00,4,DEV_USER_042,0,0,Delhi,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,4.0,0,10.6,LOW,Late-night transaction (4:00 hrs)
+TXN0475,USER_042,UNKNOWN_179,15076.04,2026-12-04 07:06:00,7,NEW_DEV_475,1,1,Hyderabad,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹15,076); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,76.3,0,75.5,HIGH,"High transaction amount (₹15,076); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0487,USER_025,UNKNOWN_640,59665.76,2026-12-04 09:31:00,9,NEW_DEV_487,1,1,Mumbai,1,1,account_takeover,0,90,HIGH,"Amount ₹59,666 is >5x user avg (₹10,610); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",0,48.5,0,73.4,HIGH,"Amount ₹59,666 is >5x user avg (₹10,610); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)"
+TXN0209,USER_021,MERCH_012,1355.18,2026-12-04 16:31:00,16,DEV_USER_021,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,10.3,0,4.1,LOW,Normal behavior
+TXN0173,USER_032,MERCH_009,1184.03,2026-12-04 17:15:00,17,DEV_USER_032,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,22.9,0,18.2,LOW,First-time beneficiary
+TXN0268,USER_021,MERCH_020,1231.98,2026-12-04 17:20:00,17,DEV_USER_021,0,1,Bengaluru,0,0,normal,1,15,LOW,First-time beneficiary,1,82.2,0,41.9,MEDIUM,First-time beneficiary
+TXN0193,USER_027,MERCH_017,1181.62,2026-12-04 21:27:00,21,DEV_USER_027,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,2.4,0,1.0,LOW,Normal behavior
+TXN0402,USER_004,MERCH_022,2547.35,2026-12-04 22:14:00,22,DEV_USER_004,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,1,59.3,0,32.7,MEDIUM,First-time beneficiary
+TXN0196,USER_043,MERCH_028,2512.24,2026-12-04 22:22:00,22,DEV_USER_043,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,37.1,0,14.8,LOW,Normal behavior
+TXN0308,USER_009,MERCH_022,1916.17,2026-12-04 22:23:00,22,DEV_USER_009,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,19.6,0,7.8,LOW,Normal behavior
+TXN0123,USER_029,MERCH_026,486.2,2026-12-04 23:44:00,23,DEV_USER_029,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,13.1,0,14.2,LOW,Late-night transaction (23:00 hrs)
+TXN0188,USER_044,MERCH_005,1163.52,2026-12-04 23:45:00,23,DEV_USER_044,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,14.2,0,14.7,LOW,Late-night transaction (23:00 hrs)
+TXN0392,USER_007,MERCH_040,205.71,2026-12-05 00:09:00,0,DEV_USER_007,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,24.8,0,18.9,LOW,Late-night transaction (0:00 hrs)
+TXN0121,USER_028,MERCH_018,1258.74,2026-12-05 00:14:00,0,DEV_USER_028,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,21.7,0,17.7,LOW,Late-night transaction (0:00 hrs)
+TXN0230,USER_022,MERCH_017,695.96,2026-12-05 00:43:00,0,DEV_USER_022,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,8.4,0,12.4,LOW,Late-night transaction (0:00 hrs)
+TXN0329,USER_009,MERCH_016,1515.44,2026-12-05 01:47:00,1,DEV_USER_009,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,15.8,0,15.3,LOW,Late-night transaction (1:00 hrs)
+TXN0177,USER_024,MERCH_023,1505.31,2026-12-05 02:23:00,2,DEV_USER_024,0,0,Delhi,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,12.5,0,14.0,LOW,Late-night transaction (2:00 hrs)
+TXN0435,USER_042,MERCH_016,561.29,2026-12-05 02:51:00,2,DEV_USER_042,0,0,Delhi,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,3.6,0,10.4,LOW,Late-night transaction (2:00 hrs)
+TXN0106,USER_021,MERCH_012,1646.91,2026-12-05 03:34:00,3,DEV_USER_021,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,15.2,0,15.1,LOW,Late-night transaction (3:00 hrs)
+TXN0040,USER_008,MERCH_019,371.62,2026-12-05 03:35:00,3,DEV_USER_008,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,7.1,0,11.8,LOW,Late-night transaction (3:00 hrs)
+TXN0377,USER_013,MERCH_016,1190.49,2026-12-05 03:48:00,3,DEV_USER_013,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,10.1,0,13.0,LOW,Late-night transaction (3:00 hrs)
+TXN0244,USER_036,MERCH_008,1049.17,2026-12-05 03:54:00,3,DEV_USER_036,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,6.9,0,11.8,LOW,Late-night transaction (3:00 hrs)
+TXN0059,USER_043,MERCH_020,1170.75,2026-12-05 03:57:00,3,DEV_USER_043,0,1,Bengaluru,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (3:00 hrs),0,24.2,0,27.7,LOW,First-time beneficiary; Late-night transaction (3:00 hrs)
+TXN0265,USER_018,MERCH_026,897.15,2026-12-05 04:23:00,4,DEV_USER_018,0,1,Mumbai,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (4:00 hrs),0,18.4,0,25.4,LOW,First-time beneficiary; Late-night transaction (4:00 hrs)
+TXN0380,USER_030,MERCH_021,344.45,2026-12-05 04:46:00,4,DEV_USER_030,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,4.5,0,10.8,LOW,Late-night transaction (4:00 hrs)
+TXN0129,USER_043,MERCH_032,1239.74,2026-12-05 05:10:00,5,DEV_USER_043,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,13.3,0,5.3,LOW,Normal behavior
+TXN0191,USER_007,MERCH_036,396.95,2026-12-05 05:41:00,5,DEV_USER_007,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,2.2,0,0.9,LOW,Normal behavior
+TXN0253,USER_005,MERCH_035,449.29,2026-12-05 05:57:00,5,DEV_USER_005,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,1.2,0,0.5,LOW,Normal behavior
+TXN0054,USER_002,MERCH_017,426.46,2026-12-05 06:16:00,6,DEV_USER_002,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,11.9,0,4.8,LOW,Normal behavior
+TXN0480,USER_044,UNKNOWN_550,54430.39,2026-12-05 08:33:00,8,NEW_DEV_480,1,1,Mumbai,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹54,430); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",1,55.8,0,67.3,HIGH,"High transaction amount (₹54,430); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)"
+TXN0458,USER_040,UNKNOWN_683,29485.99,2026-12-05 09:52:00,9,NEW_DEV_458,1,1,Pune,1,1,account_takeover,0,90,HIGH,"Amount ₹29,486 is >5x user avg (₹4,746); New/unrecognized device; First-time beneficiary; Unusual location (Pune)",1,56.2,0,76.5,HIGH,"Amount ₹29,486 is >5x user avg (₹4,746); New/unrecognized device; First-time beneficiary; Unusual location (Pune)"
+TXN0388,USER_046,MERCH_024,333.46,2026-12-05 16:13:00,16,DEV_USER_046,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,5.1,0,2.0,LOW,Normal behavior
+TXN0046,USER_028,MERCH_003,838.51,2026-12-05 16:19:00,16,DEV_USER_028,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,5.2,0,2.1,LOW,Normal behavior
+TXN0182,USER_018,MERCH_012,634.75,2026-12-05 18:34:00,18,DEV_USER_018,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,0.6,0,0.2,LOW,Normal behavior
+TXN0204,USER_004,MERCH_006,2005.75,2026-12-05 18:48:00,18,DEV_USER_004,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,17.9,0,7.2,LOW,Normal behavior
+TXN0309,USER_049,MERCH_033,1500.86,2026-12-05 19:38:00,19,DEV_USER_049,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,7.8,0,3.1,LOW,Normal behavior
+TXN0002,USER_017,MERCH_017,648.69,2026-12-05 19:47:00,19,DEV_USER_017,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,13.8,0,14.5,LOW,First-time beneficiary
+TXN0288,USER_034,MERCH_015,639.6,2026-12-05 20:10:00,20,DEV_USER_034,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,0.5,0,0.2,LOW,Normal behavior
+TXN0218,USER_007,MERCH_010,174.24,2026-12-05 20:12:00,20,DEV_USER_007,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,15.1,0,6.0,LOW,Normal behavior
+TXN0432,USER_047,MERCH_014,872.44,2026-12-05 21:19:00,21,DEV_USER_047,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,21.8,0,17.7,LOW,First-time beneficiary
+TXN0096,USER_046,MERCH_018,441.22,2026-12-05 22:11:00,22,DEV_USER_046,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,24.8,0,18.9,LOW,First-time beneficiary
+TXN0287,USER_050,MERCH_004,1141.26,2026-12-05 22:32:00,22,DEV_USER_050,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,7.8,0,3.1,LOW,Normal behavior
+TXN0406,USER_018,MERCH_010,1385.81,2026-12-05 22:45:00,22,DEV_USER_018,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,34.3,0,22.7,LOW,First-time beneficiary
+TXN0045,USER_005,MERCH_038,664.21,2026-12-06 00:02:00,0,DEV_USER_005,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,7.4,0,12.0,LOW,Late-night transaction (0:00 hrs)
+TXN0162,USER_044,MERCH_003,1156.92,2026-12-06 02:06:00,2,DEV_USER_044,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,9.8,0,12.9,LOW,Late-night transaction (2:00 hrs)
+TXN0274,USER_039,MERCH_024,2579.68,2026-12-06 02:28:00,2,DEV_USER_039,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (2:00 hrs),1,57.8,0,41.1,MEDIUM,First-time beneficiary; Late-night transaction (2:00 hrs)
+TXN0069,USER_016,MERCH_007,291.67,2026-12-06 02:44:00,2,DEV_USER_016,0,1,Delhi,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (2:00 hrs),0,27.4,0,29.0,LOW,First-time beneficiary; Late-night transaction (2:00 hrs)
+TXN0110,USER_045,MERCH_007,520.22,2026-12-06 02:55:00,2,DEV_USER_045,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,4.4,0,10.8,LOW,Late-night transaction (2:00 hrs)
+TXN0401,USER_025,MERCH_033,1420.9,2026-12-06 04:44:00,4,DEV_USER_025,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,17.2,0,15.9,LOW,Late-night transaction (4:00 hrs)
+TXN0279,USER_008,MERCH_029,681.71,2026-12-06 05:04:00,5,DEV_USER_008,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,3.7,0,1.5,LOW,Normal behavior
+TXN0305,USER_028,MERCH_026,1377.35,2026-12-06 06:16:00,6,DEV_USER_028,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,22.1,0,8.8,LOW,Normal behavior
+TXN0134,USER_036,MERCH_032,935.16,2026-12-06 06:18:00,6,DEV_USER_036,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,16.3,0,6.5,LOW,Normal behavior
+TXN0175,USER_038,MERCH_032,2163.38,2026-12-06 06:26:00,6,DEV_USER_038,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,46.5,0,27.6,LOW,First-time beneficiary
+TXN0048,USER_040,MERCH_011,879.81,2026-12-06 06:59:00,6,DEV_USER_040,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,15.9,0,6.4,LOW,Normal behavior
+TXN0472,USER_045,UNKNOWN_195,26128.42,2026-12-06 07:19:00,7,NEW_DEV_472,1,1,Delhi,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹26,128); New/unrecognized device; First-time beneficiary; Unusual location (Delhi)",1,63.1,0,70.2,HIGH,"High transaction amount (₹26,128); New/unrecognized device; First-time beneficiary; Unusual location (Delhi)"
+TXN0471,USER_008,UNKNOWN_307,15047.32,2026-12-06 11:29:00,11,NEW_DEV_471,1,1,Hyderabad,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹15,047); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,73.6,0,74.4,HIGH,"High transaction amount (₹15,047); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0489,USER_035,UNKNOWN_114,20109.43,2026-12-06 11:49:00,11,NEW_DEV_489,1,1,Pune,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹20,109); New/unrecognized device; First-time beneficiary; Unusual location (Pune)",1,64.9,0,71.0,HIGH,"High transaction amount (₹20,109); New/unrecognized device; First-time beneficiary; Unusual location (Pune)"
+TXN0084,USER_030,MERCH_014,297.95,2026-12-06 16:16:00,16,DEV_USER_030,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,19.3,0,16.7,LOW,First-time beneficiary
+TXN0339,USER_046,MERCH_019,253.79,2026-12-06 16:47:00,16,DEV_USER_046,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,9.1,0,3.6,LOW,Normal behavior
+TXN0396,USER_045,MERCH_022,570.75,2026-12-06 17:31:00,17,DEV_USER_045,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,1.5,0,0.6,LOW,Normal behavior
+TXN0154,USER_011,MERCH_040,1055.31,2026-12-06 17:39:00,17,DEV_USER_011,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,3.2,0,1.3,LOW,Normal behavior
+TXN0238,USER_010,MERCH_040,407.14,2026-12-06 18:53:00,18,DEV_USER_010,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,1.6,0,0.6,LOW,Normal behavior
+TXN0184,USER_002,MERCH_027,368.09,2026-12-06 20:03:00,20,DEV_USER_002,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,5.3,0,2.1,LOW,Normal behavior
+TXN0245,USER_006,MERCH_010,1846.97,2026-12-06 20:28:00,20,DEV_USER_006,0,1,Hyderabad,0,0,normal,0,15,LOW,First-time beneficiary,0,30.0,0,21.0,LOW,First-time beneficiary
+TXN0440,USER_035,MERCH_008,347.24,2026-12-06 21:20:00,21,DEV_USER_035,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,5.4,0,2.2,LOW,Normal behavior
+TXN0436,USER_036,MERCH_030,917.94,2026-12-06 21:35:00,21,DEV_USER_036,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,4.2,0,1.7,LOW,Normal behavior
+TXN0321,USER_021,MERCH_035,1049.1,2026-12-06 23:58:00,23,DEV_USER_021,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,17.6,0,16.0,LOW,Late-night transaction (23:00 hrs)
+TXN0400,USER_020,MERCH_025,515.22,2026-12-07 01:15:00,1,DEV_USER_020,0,0,Delhi,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,3.0,0,10.2,LOW,Late-night transaction (1:00 hrs)
+TXN0281,USER_020,MERCH_012,757.56,2026-12-07 03:45:00,3,DEV_USER_020,0,0,Delhi,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,6.8,0,11.7,LOW,Late-night transaction (3:00 hrs)
+TXN0385,USER_030,MERCH_009,284.09,2026-12-07 03:50:00,3,DEV_USER_030,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (3:00 hrs),0,25.5,0,28.2,LOW,First-time beneficiary; Late-night transaction (3:00 hrs)
+TXN0261,USER_041,MERCH_030,230.48,2026-12-07 04:08:00,4,DEV_USER_041,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,17.9,0,16.2,LOW,Late-night transaction (4:00 hrs)
+TXN0050,USER_018,MERCH_003,433.95,2026-12-07 04:44:00,4,DEV_USER_018,0,1,Mumbai,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (4:00 hrs),0,17.5,0,25.0,LOW,First-time beneficiary; Late-night transaction (4:00 hrs)
+TXN0070,USER_015,MERCH_004,620.32,2026-12-07 04:44:00,4,DEV_USER_015,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,3.7,0,10.5,LOW,Late-night transaction (4:00 hrs)
+TXN0490,USER_017,UNKNOWN_618,19232.82,2026-12-07 08:59:00,8,NEW_DEV_490,1,1,Hyderabad,1,1,account_takeover,0,90,HIGH,"Amount ₹19,233 is >5x user avg (₹3,150); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,68.1,0,81.2,HIGH,"Amount ₹19,233 is >5x user avg (₹3,150); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0262,USER_019,MERCH_003,263.05,2026-12-07 16:50:00,16,DEV_USER_019,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,8.8,0,3.5,LOW,Normal behavior
+TXN0101,USER_034,MERCH_032,1625.77,2026-12-07 17:15:00,17,DEV_USER_034,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,8.1,0,3.2,LOW,Normal behavior
+TXN0092,USER_046,MERCH_016,420.82,2026-12-07 17:37:00,17,DEV_USER_046,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,1.3,0,0.5,LOW,Normal behavior
+TXN0439,USER_001,MERCH_005,429.97,2026-12-07 19:17:00,19,DEV_USER_001,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,3.0,0,1.2,LOW,Normal behavior
+TXN0208,USER_001,MERCH_017,436.76,2026-12-07 20:13:00,20,DEV_USER_001,0,0,Pune,0,0,normal,1,0,LOW,Normal behavior,1,79.6,0,31.8,MEDIUM,Normal behavior
+TXN0108,USER_007,MERCH_020,261.65,2026-12-07 20:14:00,20,DEV_USER_007,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,7.9,0,3.2,LOW,Normal behavior
+TXN0117,USER_041,MERCH_016,246.32,2026-12-07 20:42:00,20,DEV_USER_041,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,7.8,0,3.1,LOW,Normal behavior
+TXN0383,USER_010,MERCH_016,264.41,2026-12-07 21:14:00,21,DEV_USER_010,0,1,Hyderabad,0,0,normal,0,15,LOW,First-time beneficiary,0,27.2,0,19.9,LOW,First-time beneficiary
+TXN0089,USER_037,MERCH_024,1110.04,2026-12-07 23:44:00,23,DEV_USER_037,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,17.3,0,15.9,LOW,Late-night transaction (23:00 hrs)
+TXN0320,USER_034,MERCH_031,2117.08,2026-12-08 00:20:00,0,DEV_USER_034,0,1,Bengaluru,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (0:00 hrs),0,51.5,0,38.6,MEDIUM,First-time beneficiary; Late-night transaction (0:00 hrs)
+TXN0023,USER_013,MERCH_012,596.51,2026-12-08 00:28:00,0,DEV_USER_013,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,7.7,0,12.1,LOW,Late-night transaction (0:00 hrs)
+TXN0303,USER_016,MERCH_019,352.85,2026-12-08 01:22:00,1,DEV_USER_016,0,1,Delhi,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (1:00 hrs),0,28.4,0,29.4,LOW,First-time beneficiary; Late-night transaction (1:00 hrs)
+TXN0421,USER_037,MERCH_036,924.36,2026-12-08 01:34:00,1,DEV_USER_037,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,7.1,0,11.8,LOW,Late-night transaction (1:00 hrs)
+TXN0179,USER_043,MERCH_002,1865.32,2026-12-08 02:40:00,2,DEV_USER_043,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,20.8,0,17.3,LOW,Late-night transaction (2:00 hrs)
+TXN0034,USER_017,MERCH_017,438.08,2026-12-08 02:45:00,2,DEV_USER_017,0,1,Bengaluru,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (2:00 hrs),0,20.5,0,26.2,LOW,First-time beneficiary; Late-night transaction (2:00 hrs)
+TXN0324,USER_046,MERCH_031,325.55,2026-12-08 03:45:00,3,DEV_USER_046,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,7.8,0,12.1,LOW,Late-night transaction (3:00 hrs)
+TXN0338,USER_018,MERCH_030,747.47,2026-12-08 04:07:00,4,DEV_USER_018,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,5.6,0,11.2,LOW,Late-night transaction (4:00 hrs)
+TXN0293,USER_042,MERCH_002,949.85,2026-12-08 04:36:00,4,DEV_USER_042,0,1,Delhi,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (4:00 hrs),0,19.2,0,25.7,LOW,First-time beneficiary; Late-night transaction (4:00 hrs)
+TXN0328,USER_014,MERCH_036,578.79,2026-12-08 05:34:00,5,DEV_USER_014,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,1.5,0,0.6,LOW,Normal behavior
+TXN0181,USER_038,MERCH_010,1095.7,2026-12-08 05:55:00,5,DEV_USER_038,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,10.7,0,4.3,LOW,Normal behavior
+TXN0051,USER_015,MERCH_020,570.5,2026-12-08 05:58:00,5,DEV_USER_015,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,1.5,0,0.6,LOW,Normal behavior
+TXN0376,USER_031,MERCH_001,673.13,2026-12-08 05:58:00,5,DEV_USER_031,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,3.2,0,1.3,LOW,Normal behavior
+TXN0362,USER_018,MERCH_008,1302.9,2026-12-08 06:56:00,6,DEV_USER_018,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,19.5,0,7.8,LOW,Normal behavior
+TXN0481,USER_023,UNKNOWN_730,25596.19,2026-12-08 07:47:00,7,NEW_DEV_481,1,1,Hyderabad,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹25,596); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,63.8,0,70.5,HIGH,"High transaction amount (₹25,596); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0462,USER_009,UNKNOWN_879,37546.77,2026-12-08 09:45:00,9,NEW_DEV_462,1,1,Bengaluru,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹37,547); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)",0,50.6,0,65.2,HIGH,"High transaction amount (₹37,547); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)"
+TXN0444,USER_008,UNKNOWN_623,27813.12,2026-12-08 10:07:00,10,NEW_DEV_444,1,1,Bengaluru,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹27,813); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)",0,50.5,0,65.2,HIGH,"High transaction amount (₹27,813); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)"
+TXN0484,USER_009,UNKNOWN_897,20897.41,2026-12-08 10:41:00,10,NEW_DEV_484,1,1,Delhi,1,1,account_takeover,1,75,HIGH,"High transaction amount (₹20,897); New/unrecognized device; First-time beneficiary; Unusual location (Delhi)",1,98.7,0,84.5,HIGH,"High transaction amount (₹20,897); New/unrecognized device; First-time beneficiary; Unusual location (Delhi)"
+TXN0455,USER_042,UNKNOWN_369,84951.89,2026-12-08 10:55:00,10,NEW_DEV_455,1,1,Hyderabad,1,1,account_takeover,0,90,HIGH,"Amount ₹84,952 is >5x user avg (₹13,374); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,65.5,0,80.2,HIGH,"Amount ₹84,952 is >5x user avg (₹13,374); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0478,USER_005,UNKNOWN_205,66153.44,2026-12-08 11:05:00,11,NEW_DEV_478,1,1,Pune,1,1,account_takeover,0,90,HIGH,"Amount ₹66,153 is >5x user avg (₹10,148); New/unrecognized device; First-time beneficiary; Unusual location (Pune)",1,57.5,0,77.0,HIGH,"Amount ₹66,153 is >5x user avg (₹10,148); New/unrecognized device; First-time beneficiary; Unusual location (Pune)"
+TXN0017,USER_038,MERCH_004,2297.29,2026-12-08 16:04:00,16,DEV_USER_038,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,31.7,0,12.7,LOW,Normal behavior
+TXN0342,USER_021,MERCH_029,835.09,2026-12-08 16:16:00,16,DEV_USER_021,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,4.9,0,2.0,LOW,Normal behavior
+TXN0317,USER_010,MERCH_008,523.58,2026-12-08 16:36:00,16,DEV_USER_010,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,2.8,0,1.1,LOW,Normal behavior
+TXN0344,USER_045,MERCH_020,173.75,2026-12-08 16:42:00,16,DEV_USER_045,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,16.7,0,6.7,LOW,Normal behavior
+TXN0282,USER_033,MERCH_016,1529.77,2026-12-08 17:12:00,17,DEV_USER_033,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,29.4,0,20.8,LOW,First-time beneficiary
+TXN0016,USER_016,MERCH_036,313.65,2026-12-08 17:21:00,17,DEV_USER_016,0,0,Delhi,0,0,normal,0,0,LOW,Normal behavior,0,3.3,0,1.3,LOW,Normal behavior
+TXN0114,USER_006,MERCH_039,1611.58,2026-12-08 17:35:00,17,DEV_USER_006,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,7.9,0,3.2,LOW,Normal behavior
+TXN0180,USER_022,MERCH_005,907.17,2026-12-08 18:50:00,18,DEV_USER_022,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,0.3,0,0.1,LOW,Normal behavior
+TXN0373,USER_025,MERCH_006,815.28,2026-12-08 20:13:00,20,DEV_USER_025,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,18.8,0,16.5,LOW,First-time beneficiary
+TXN0081,USER_032,MERCH_025,746.66,2026-12-08 20:27:00,20,DEV_USER_032,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,1.4,0,0.6,LOW,Normal behavior
+TXN0075,USER_041,MERCH_019,243.08,2026-12-08 20:28:00,20,DEV_USER_041,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,8.4,0,3.4,LOW,Normal behavior
+TXN0032,USER_044,MERCH_037,1196.96,2026-12-08 22:07:00,22,DEV_USER_044,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,7.0,0,2.8,LOW,Normal behavior
+TXN0103,USER_019,MERCH_038,291.92,2026-12-08 22:44:00,22,DEV_USER_019,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,13.6,0,5.4,LOW,Normal behavior
+TXN0170,USER_044,MERCH_036,859.29,2026-12-08 23:01:00,23,DEV_USER_044,0,0,Hyderabad,0,0,normal,1,15,LOW,Late-night transaction (23:00 hrs),1,80.8,0,41.3,MEDIUM,Late-night transaction (23:00 hrs)
+TXN0378,USER_026,MERCH_025,2019.31,2026-12-09 00:20:00,0,DEV_USER_026,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (0:00 hrs),0,45.8,0,36.3,MEDIUM,First-time beneficiary; Late-night transaction (0:00 hrs)
+TXN0161,USER_019,MERCH_013,363.7,2026-12-09 01:51:00,1,DEV_USER_019,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,6.9,0,11.8,LOW,Late-night transaction (1:00 hrs)
+TXN0171,USER_040,MERCH_030,1682.92,2026-12-09 02:04:00,2,DEV_USER_040,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,16.6,0,15.6,LOW,Late-night transaction (2:00 hrs)
+TXN0047,USER_014,MERCH_036,680.19,2026-12-09 02:06:00,2,DEV_USER_014,0,1,Hyderabad,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (2:00 hrs),0,19.3,0,25.7,LOW,First-time beneficiary; Late-night transaction (2:00 hrs)
+TXN0394,USER_037,MERCH_006,1216.44,2026-12-09 03:14:00,3,DEV_USER_037,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,10.2,0,13.1,LOW,Late-night transaction (3:00 hrs)
+TXN0246,USER_006,MERCH_002,1812.42,2026-12-09 05:28:00,5,DEV_USER_006,0,1,Hyderabad,0,0,normal,0,15,LOW,First-time beneficiary,0,31.5,0,21.6,LOW,First-time beneficiary
+TXN0074,USER_017,MERCH_034,406.67,2026-12-09 05:40:00,5,DEV_USER_017,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,16.3,0,15.5,LOW,First-time beneficiary
+TXN0167,USER_049,MERCH_026,1956.1,2026-12-09 05:43:00,5,DEV_USER_049,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,20.7,0,8.3,LOW,Normal behavior
+TXN0024,USER_030,MERCH_036,141.69,2026-12-09 05:59:00,5,DEV_USER_030,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,23.5,0,9.4,LOW,Normal behavior
+TXN0120,USER_044,MERCH_038,1035.74,2026-12-09 06:16:00,6,DEV_USER_044,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,17.1,0,6.8,LOW,Normal behavior
+TXN0451,USER_003,UNKNOWN_679,35206.92,2026-12-09 09:34:00,9,NEW_DEV_451,1,1,Hyderabad,1,1,account_takeover,0,90,HIGH,"Amount ₹35,207 is >5x user avg (₹6,292); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,52.9,0,75.2,HIGH,"Amount ₹35,207 is >5x user avg (₹6,292); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0200,USER_039,MERCH_020,1062.73,2026-12-09 16:11:00,16,DEV_USER_039,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,6.5,0,2.6,LOW,Normal behavior
+TXN0408,USER_024,MERCH_028,580.92,2026-12-09 17:08:00,17,DEV_USER_024,0,1,Delhi,0,0,normal,0,15,LOW,First-time beneficiary,0,13.1,0,14.2,LOW,First-time beneficiary
+TXN0276,USER_042,MERCH_012,348.02,2026-12-09 19:07:00,19,DEV_USER_042,0,1,Delhi,0,0,normal,0,15,LOW,First-time beneficiary,0,18.7,0,16.5,LOW,First-time beneficiary
+TXN0178,USER_026,MERCH_030,2378.45,2026-12-09 19:07:00,19,DEV_USER_026,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,31.1,0,12.4,LOW,Normal behavior
+TXN0325,USER_036,MERCH_035,1133.53,2026-12-09 20:07:00,20,DEV_USER_036,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,22.3,0,17.9,LOW,First-time beneficiary
+TXN0131,USER_021,MERCH_026,1674.53,2026-12-09 21:07:00,21,DEV_USER_021,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,11.3,0,4.5,LOW,Normal behavior
+TXN0100,USER_023,MERCH_018,2826.12,2026-12-09 21:17:00,21,DEV_USER_023,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,48.2,0,19.3,LOW,Normal behavior
+TXN0053,USER_050,MERCH_035,728.91,2026-12-09 21:41:00,21,DEV_USER_050,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,4.1,0,1.6,LOW,Normal behavior
+TXN0413,USER_020,MERCH_028,176.92,2026-12-09 23:09:00,23,DEV_USER_020,0,0,Delhi,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,28.9,0,20.6,LOW,Late-night transaction (23:00 hrs)
+TXN0299,USER_008,MERCH_004,356.39,2026-12-09 23:15:00,23,DEV_USER_008,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,18.1,0,16.2,LOW,Late-night transaction (23:00 hrs)
+TXN0323,USER_016,MERCH_020,602.89,2026-12-10 00:19:00,0,DEV_USER_016,0,0,Delhi,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,7.6,0,12.0,LOW,Late-night transaction (0:00 hrs)
+TXN0008,USER_001,MERCH_007,170.96,2026-12-10 00:48:00,0,DEV_USER_001,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,28.2,0,20.3,LOW,Late-night transaction (0:00 hrs)
+TXN0382,USER_002,MERCH_027,883.21,2026-12-10 00:59:00,0,DEV_USER_002,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,13.2,0,14.3,LOW,Late-night transaction (0:00 hrs)
+TXN0126,USER_049,MERCH_012,2038.42,2026-12-10 01:02:00,1,DEV_USER_049,0,1,Mumbai,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (1:00 hrs),0,42.7,0,35.1,MEDIUM,First-time beneficiary; Late-night transaction (1:00 hrs)
+TXN0199,USER_008,MERCH_036,1053.05,2026-12-10 01:14:00,1,DEV_USER_008,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,7.9,0,12.2,LOW,Late-night transaction (1:00 hrs)
+TXN0169,USER_044,MERCH_024,1072.0,2026-12-10 01:24:00,1,DEV_USER_044,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,8.2,0,12.3,LOW,Late-night transaction (1:00 hrs)
+TXN0393,USER_023,MERCH_026,729.91,2026-12-10 04:25:00,4,DEV_USER_023,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (4:00 hrs),0,16.1,0,24.4,LOW,First-time beneficiary; Late-night transaction (4:00 hrs)
+TXN0354,USER_026,MERCH_038,1957.82,2026-12-10 05:00:00,5,DEV_USER_026,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,20.7,0,8.3,LOW,Normal behavior
+TXN0098,USER_006,MERCH_030,741.7,2026-12-10 06:28:00,6,DEV_USER_006,0,1,Hyderabad,0,0,normal,0,15,LOW,First-time beneficiary,0,16.8,0,15.7,LOW,First-time beneficiary
+TXN0465,USER_033,UNKNOWN_599,76412.21,2026-12-10 07:59:00,7,NEW_DEV_465,1,1,Hyderabad,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹76,412); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,70.7,0,73.3,HIGH,"High transaction amount (₹76,412); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0469,USER_021,UNKNOWN_907,55455.35,2026-12-10 10:35:00,10,NEW_DEV_469,1,1,Hyderabad,1,1,account_takeover,0,90,HIGH,"Amount ₹55,455 is >5x user avg (₹10,643); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",0,43.2,0,71.3,HIGH,"Amount ₹55,455 is >5x user avg (₹10,643); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0460,USER_019,UNKNOWN_238,81667.81,2026-12-10 12:17:00,12,NEW_DEV_460,1,1,Mumbai,1,1,account_takeover,0,90,HIGH,"Amount ₹81,668 is >5x user avg (₹8,506); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",1,78.4,0,85.4,HIGH,"Amount ₹81,668 is >5x user avg (₹8,506); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)"
+TXN0443,USER_012,UNKNOWN_420,20932.64,2026-12-10 12:37:00,12,NEW_DEV_443,1,1,Mumbai,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹20,933); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",1,71.5,0,73.6,HIGH,"High transaction amount (₹20,933); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)"
+TXN0207,USER_034,MERCH_039,1051.83,2026-12-10 16:14:00,16,DEV_USER_034,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,7.0,0,2.8,LOW,Normal behavior
+TXN0416,USER_009,MERCH_040,1025.05,2026-12-10 16:25:00,16,DEV_USER_009,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,21.7,0,17.7,LOW,First-time beneficiary
+TXN0391,USER_035,MERCH_028,886.01,2026-12-10 16:32:00,16,DEV_USER_035,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,5.7,0,2.3,LOW,Normal behavior
+TXN0434,USER_005,MERCH_002,584.72,2026-12-10 16:51:00,16,DEV_USER_005,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,3.1,0,1.2,LOW,Normal behavior
+TXN0252,USER_016,MERCH_040,622.15,2026-12-10 17:03:00,17,DEV_USER_016,0,1,Delhi,0,0,normal,0,15,LOW,First-time beneficiary,0,13.7,0,14.5,LOW,First-time beneficiary
+TXN0158,USER_030,MERCH_007,541.94,2026-12-10 19:24:00,19,DEV_USER_030,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,2.3,0,0.9,LOW,Normal behavior
+TXN0066,USER_044,MERCH_002,418.49,2026-12-10 19:51:00,19,DEV_USER_044,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,3.3,0,1.3,LOW,Normal behavior
+TXN0333,USER_049,MERCH_006,1790.34,2026-12-10 21:18:00,21,DEV_USER_049,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,14.1,0,5.6,LOW,Normal behavior
+TXN0346,USER_041,MERCH_009,368.66,2026-12-10 21:39:00,21,DEV_USER_041,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,19.2,0,16.7,LOW,First-time beneficiary
+TXN0302,USER_032,MERCH_026,315.86,2026-12-10 23:01:00,23,DEV_USER_032,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (23:00 hrs),0,34.9,0,32.0,MEDIUM,First-time beneficiary; Late-night transaction (23:00 hrs)
+TXN0111,USER_037,MERCH_012,1558.26,2026-12-10 23:30:00,23,DEV_USER_037,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,21.1,0,17.4,LOW,Late-night transaction (23:00 hrs)
+TXN0414,USER_027,MERCH_017,638.44,2026-12-10 23:50:00,23,DEV_USER_027,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,14.6,0,14.8,LOW,Late-night transaction (23:00 hrs)
+TXN0336,USER_001,MERCH_022,138.75,2026-12-11 01:38:00,1,DEV_USER_001,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,26.1,0,19.4,LOW,Late-night transaction (1:00 hrs)
+TXN0343,USER_022,MERCH_017,917.02,2026-12-11 01:46:00,1,DEV_USER_022,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,6.9,0,11.8,LOW,Late-night transaction (1:00 hrs)
+TXN0242,USER_030,MERCH_027,361.65,2026-12-11 04:24:00,4,DEV_USER_030,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,3.1,0,10.2,LOW,Late-night transaction (4:00 hrs)
+TXN0240,USER_040,MERCH_015,1981.87,2026-12-11 04:47:00,4,DEV_USER_040,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,19.5,0,16.8,LOW,Late-night transaction (4:00 hrs)
+TXN0289,USER_034,MERCH_036,796.22,2026-12-11 05:05:00,5,DEV_USER_034,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,6.8,0,2.7,LOW,Normal behavior
+TXN0141,USER_019,MERCH_032,513.58,2026-12-11 05:37:00,5,DEV_USER_019,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,1.4,0,0.6,LOW,Normal behavior
+TXN0093,USER_045,MERCH_008,437.02,2026-12-11 05:43:00,5,DEV_USER_045,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,1.3,0,0.5,LOW,Normal behavior
+TXN0236,USER_005,MERCH_035,193.33,2026-12-11 05:50:00,5,DEV_USER_005,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,17.8,0,7.1,LOW,Normal behavior
+TXN0152,USER_011,MERCH_004,242.42,2026-12-11 06:01:00,6,DEV_USER_011,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,21.0,0,8.4,LOW,Normal behavior
+TXN0486,USER_026,UNKNOWN_606,69866.11,2026-12-11 07:03:00,7,NEW_DEV_486,1,1,Bengaluru,1,1,account_takeover,0,90,HIGH,"Amount ₹69,866 is >5x user avg (₹13,659); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)",1,70.0,0,82.0,HIGH,"Amount ₹69,866 is >5x user avg (₹13,659); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)"
+TXN0477,USER_045,UNKNOWN_589,44561.98,2026-12-11 08:55:00,8,NEW_DEV_477,1,1,Mumbai,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹44,562); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",1,55.4,0,67.2,HIGH,"High transaction amount (₹44,562); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)"
+TXN0399,USER_012,MERCH_026,1309.23,2026-12-11 16:13:00,16,DEV_USER_012,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,10.4,0,4.2,LOW,Normal behavior
+TXN0403,USER_050,MERCH_029,486.34,2026-12-11 16:40:00,16,DEV_USER_050,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,13.9,0,14.6,LOW,First-time beneficiary
+TXN0266,USER_025,MERCH_024,1371.56,2026-12-11 18:31:00,18,DEV_USER_025,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,2.8,0,1.1,LOW,Normal behavior
+TXN0041,USER_046,MERCH_017,394.18,2026-12-11 19:43:00,19,DEV_USER_046,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,16.9,0,15.8,LOW,First-time beneficiary
+TXN0301,USER_037,MERCH_033,874.28,2026-12-11 19:48:00,19,DEV_USER_037,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,16.5,0,15.6,LOW,First-time beneficiary
+TXN0419,USER_026,MERCH_032,1852.56,2026-12-11 20:47:00,20,DEV_USER_026,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,14.8,0,5.9,LOW,Normal behavior
+TXN0076,USER_018,MERCH_009,1042.5,2026-12-11 21:57:00,21,DEV_USER_018,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,5.0,0,2.0,LOW,Normal behavior
+TXN0381,USER_024,MERCH_015,1541.82,2026-12-11 22:02:00,22,DEV_USER_024,0,0,Delhi,0,0,normal,0,0,LOW,Normal behavior,0,9.1,0,3.6,LOW,Normal behavior
+TXN0010,USER_039,MERCH_024,700.3,2026-12-11 23:01:00,23,DEV_USER_039,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,15.7,0,15.3,LOW,Late-night transaction (23:00 hrs)
+TXN0078,USER_027,MERCH_014,1419.67,2026-12-12 00:29:00,0,DEV_USER_027,0,1,Bengaluru,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (0:00 hrs),0,38.3,0,33.3,MEDIUM,First-time beneficiary; Late-night transaction (0:00 hrs)
+TXN0125,USER_048,MERCH_015,130.44,2026-12-12 01:16:00,1,DEV_USER_048,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,27.3,0,19.9,LOW,Late-night transaction (1:00 hrs)
+TXN0418,USER_020,MERCH_021,269.37,2026-12-12 01:44:00,1,DEV_USER_020,0,0,Delhi,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,13.6,0,14.4,LOW,Late-night transaction (1:00 hrs)
+TXN0280,USER_044,MERCH_036,953.65,2026-12-12 02:22:00,2,DEV_USER_044,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,6.5,0,11.6,LOW,Late-night transaction (2:00 hrs)
+TXN0229,USER_027,MERCH_022,581.83,2026-12-12 02:38:00,2,DEV_USER_027,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,4.3,0,10.7,LOW,Late-night transaction (2:00 hrs)
+TXN0370,USER_034,MERCH_020,1074.79,2026-12-12 03:26:00,3,DEV_USER_034,0,1,Bengaluru,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (3:00 hrs),0,22.6,0,27.0,LOW,First-time beneficiary; Late-night transaction (3:00 hrs)
+TXN0297,USER_021,MERCH_026,780.43,2026-12-12 03:55:00,3,DEV_USER_021,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,6.3,0,11.5,LOW,Late-night transaction (3:00 hrs)
+TXN0166,USER_019,MERCH_005,440.1,2026-12-12 04:07:00,4,DEV_USER_019,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,1.7,0,9.7,LOW,Late-night transaction (4:00 hrs)
+TXN0043,USER_001,MERCH_017,377.96,2026-12-12 04:08:00,4,DEV_USER_001,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,4.2,0,10.7,LOW,Late-night transaction (4:00 hrs)
+TXN0216,USER_015,MERCH_008,238.79,2026-12-12 04:10:00,4,DEV_USER_015,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,15.5,0,15.2,LOW,Late-night transaction (4:00 hrs)
+TXN0428,USER_049,MERCH_007,647.53,2026-12-12 04:27:00,4,DEV_USER_049,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,3.1,0,10.2,LOW,Late-night transaction (4:00 hrs)
+TXN0235,USER_014,MERCH_009,481.58,2026-12-12 04:31:00,4,DEV_USER_014,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,1.4,0,9.6,LOW,Late-night transaction (4:00 hrs)
+TXN0085,USER_021,MERCH_027,828.73,2026-12-12 04:56:00,4,DEV_USER_021,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,7.3,0,11.9,LOW,Late-night transaction (4:00 hrs)
+TXN0143,USER_030,MERCH_016,607.51,2026-12-12 05:12:00,5,DEV_USER_030,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,15.2,0,15.1,LOW,First-time beneficiary
+TXN0351,USER_011,MERCH_014,632.53,2026-12-12 05:33:00,5,DEV_USER_011,0,1,Hyderabad,0,0,normal,0,15,LOW,First-time beneficiary,0,15.5,0,15.2,LOW,First-time beneficiary
+TXN0260,USER_035,MERCH_030,328.02,2026-12-12 05:41:00,5,DEV_USER_035,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,17.9,0,16.2,LOW,First-time beneficiary
+TXN0237,USER_043,MERCH_039,1914.19,2026-12-12 06:49:00,6,DEV_USER_043,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,34.9,0,23.0,LOW,First-time beneficiary
+TXN0448,USER_004,UNKNOWN_675,24557.43,2026-12-12 08:31:00,8,NEW_DEV_448,1,1,Hyderabad,1,1,account_takeover,0,90,HIGH,"Amount ₹24,557 is >5x user avg (₹4,053); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,62.3,0,78.9,HIGH,"Amount ₹24,557 is >5x user avg (₹4,053); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0473,USER_042,UNKNOWN_153,41029.06,2026-12-12 10:05:00,10,NEW_DEV_473,1,1,Mumbai,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹41,029); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",0,43.7,0,62.5,HIGH,"High transaction amount (₹41,029); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)"
+TXN0479,USER_021,UNKNOWN_756,41790.47,2026-12-12 10:08:00,10,NEW_DEV_479,1,1,Mumbai,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹41,790); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",0,42.8,0,62.1,HIGH,"High transaction amount (₹41,790); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)"
+TXN0488,USER_001,UNKNOWN_474,42078.68,2026-12-12 10:08:00,10,NEW_DEV_488,1,1,Hyderabad,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹42,079); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",0,43.0,0,62.2,HIGH,"High transaction amount (₹42,079); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0407,USER_021,MERCH_020,293.63,2026-12-12 17:05:00,17,DEV_USER_021,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,20.3,0,17.1,LOW,First-time beneficiary
+TXN0214,USER_045,MERCH_016,570.29,2026-12-12 17:27:00,17,DEV_USER_045,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,13.2,0,14.3,LOW,First-time beneficiary
+TXN0256,USER_034,MERCH_033,1314.79,2026-12-12 17:33:00,17,DEV_USER_034,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,4.6,0,1.8,LOW,Normal behavior
+TXN0427,USER_043,MERCH_037,1901.67,2026-12-12 18:41:00,18,DEV_USER_043,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,35.7,0,23.3,LOW,First-time beneficiary
+TXN0314,USER_002,MERCH_027,348.77,2026-12-12 21:43:00,21,DEV_USER_002,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,5.4,0,2.2,LOW,Normal behavior
+TXN0217,USER_050,MERCH_010,1190.07,2026-12-12 21:46:00,21,DEV_USER_050,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,2.9,0,1.2,LOW,Normal behavior
+TXN0153,USER_023,MERCH_027,1162.02,2026-12-12 22:09:00,22,DEV_USER_023,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,6.3,0,2.5,LOW,Normal behavior
+TXN0430,USER_029,MERCH_038,937.82,2026-12-12 22:29:00,22,DEV_USER_029,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,9.5,0,3.8,LOW,Normal behavior
+TXN0404,USER_015,MERCH_038,545.92,2026-12-13 00:24:00,0,DEV_USER_015,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (0:00 hrs),0,28.0,0,29.2,LOW,First-time beneficiary; Late-night transaction (0:00 hrs)
+TXN0298,USER_049,MERCH_016,648.04,2026-12-13 00:35:00,0,DEV_USER_049,0,1,Mumbai,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (0:00 hrs),0,28.0,0,29.2,LOW,First-time beneficiary; Late-night transaction (0:00 hrs)
+TXN0283,USER_002,MERCH_036,640.88,2026-12-13 00:36:00,0,DEV_USER_002,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,7.0,0,11.8,LOW,Late-night transaction (0:00 hrs)
+TXN0270,USER_047,MERCH_004,762.37,2026-12-13 01:27:00,1,DEV_USER_047,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,6.1,0,11.4,LOW,Late-night transaction (1:00 hrs)
+TXN0174,USER_030,MERCH_035,461.24,2026-12-13 02:47:00,2,DEV_USER_030,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (2:00 hrs),0,20.0,0,26.0,LOW,First-time beneficiary; Late-night transaction (2:00 hrs)
+TXN0195,USER_007,MERCH_038,352.85,2026-12-13 04:08:00,4,DEV_USER_007,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,2.8,0,10.1,LOW,Late-night transaction (4:00 hrs)
+TXN0326,USER_026,MERCH_003,717.21,2026-12-13 04:51:00,4,DEV_USER_026,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,5.7,0,11.3,LOW,Late-night transaction (4:00 hrs)
+TXN0037,USER_009,MERCH_024,2078.67,2026-12-13 06:04:00,6,DEV_USER_009,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,31.4,0,12.6,LOW,Normal behavior
+TXN0468,USER_035,UNKNOWN_374,72739.34,2026-12-13 09:27:00,9,NEW_DEV_468,1,1,Hyderabad,1,1,account_takeover,0,90,HIGH,"Amount ₹72,739 is >5x user avg (₹10,705); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,53.5,0,75.4,HIGH,"Amount ₹72,739 is >5x user avg (₹10,705); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0464,USER_027,UNKNOWN_512,59353.94,2026-12-13 11:04:00,11,NEW_DEV_464,1,1,Pune,1,1,account_takeover,0,90,HIGH,"Amount ₹59,354 is >5x user avg (₹6,708); New/unrecognized device; First-time beneficiary; Unusual location (Pune)",1,56.6,0,76.6,HIGH,"Amount ₹59,354 is >5x user avg (₹6,708); New/unrecognized device; First-time beneficiary; Unusual location (Pune)"
+TXN0463,USER_044,UNKNOWN_742,55419.79,2026-12-13 11:09:00,11,NEW_DEV_463,1,1,Bengaluru,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹55,420); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)",1,56.9,0,67.8,HIGH,"High transaction amount (₹55,420); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)"
+TXN0168,USER_006,MERCH_030,1230.81,2026-12-13 16:16:00,16,DEV_USER_006,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,8.6,0,3.4,LOW,Normal behavior
+TXN0213,USER_008,MERCH_040,388.79,2026-12-13 16:20:00,16,DEV_USER_008,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,15.1,0,15.0,LOW,First-time beneficiary
+TXN0027,USER_011,MERCH_030,458.46,2026-12-13 16:24:00,16,DEV_USER_011,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,3.8,0,1.5,LOW,Normal behavior
+TXN0306,USER_003,MERCH_024,611.36,2026-12-13 16:36:00,16,DEV_USER_003,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,4.1,0,1.6,LOW,Normal behavior
+TXN0232,USER_042,MERCH_006,1400.06,2026-12-13 18:38:00,18,DEV_USER_042,0,0,Delhi,0,0,normal,0,0,LOW,Normal behavior,0,3.9,0,1.6,LOW,Normal behavior
+TXN0160,USER_043,MERCH_004,1792.27,2026-12-13 20:00:00,20,DEV_USER_043,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,30.6,0,21.2,LOW,First-time beneficiary
+TXN0295,USER_044,MERCH_004,286.21,2026-12-13 20:29:00,20,DEV_USER_044,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,4.9,0,2.0,LOW,Normal behavior
+TXN0420,USER_021,MERCH_024,1410.78,2026-12-13 20:52:00,20,DEV_USER_021,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,5.4,0,2.2,LOW,Normal behavior
+TXN0003,USER_038,MERCH_009,3029.83,2026-12-13 21:14:00,21,DEV_USER_038,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,1,67.6,0,36.0,MEDIUM,First-time beneficiary
+TXN0395,USER_006,MERCH_004,1257.76,2026-12-13 22:24:00,22,DEV_USER_006,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,7.9,0,3.2,LOW,Normal behavior
+TXN0357,USER_024,MERCH_025,2258.81,2026-12-13 23:55:00,23,DEV_USER_024,0,1,Delhi,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (23:00 hrs),1,59.9,0,42.0,MEDIUM,First-time beneficiary; Late-night transaction (23:00 hrs)
+TXN0215,USER_038,MERCH_020,1507.59,2026-12-14 00:05:00,0,DEV_USER_038,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,23.4,0,18.4,LOW,Late-night transaction (0:00 hrs)
+TXN0359,USER_035,MERCH_015,811.41,2026-12-14 00:08:00,0,DEV_USER_035,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,11.0,0,13.4,LOW,Late-night transaction (0:00 hrs)
+TXN0247,USER_004,MERCH_006,1068.75,2026-12-14 00:23:00,0,DEV_USER_004,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,17.6,0,16.0,LOW,Late-night transaction (0:00 hrs)
+TXN0307,USER_005,MERCH_018,619.15,2026-12-14 00:28:00,0,DEV_USER_005,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,8.3,0,12.3,LOW,Late-night transaction (0:00 hrs)
+TXN0425,USER_038,MERCH_027,2843.01,2026-12-14 00:32:00,0,DEV_USER_038,0,0,Bengaluru,0,0,normal,1,15,LOW,Late-night transaction (0:00 hrs),1,100.0,0,49.0,MEDIUM,Late-night transaction (0:00 hrs)
+TXN0312,USER_011,MERCH_038,1027.48,2026-12-14 01:47:00,1,DEV_USER_011,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,7.9,0,12.2,LOW,Late-night transaction (1:00 hrs)
+TXN0148,USER_040,MERCH_035,2118.78,2026-12-14 02:05:00,2,DEV_USER_040,0,1,Mumbai,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (2:00 hrs),0,45.5,0,36.2,MEDIUM,First-time beneficiary; Late-night transaction (2:00 hrs)
+TXN0341,USER_006,MERCH_009,642.97,2026-12-14 02:06:00,2,DEV_USER_006,0,1,Hyderabad,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (2:00 hrs),0,19.3,0,25.7,LOW,First-time beneficiary; Late-night transaction (2:00 hrs)
+TXN0061,USER_043,MERCH_040,2580.56,2026-12-14 02:47:00,2,DEV_USER_043,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,47.2,0,27.9,LOW,Late-night transaction (2:00 hrs)
+TXN0233,USER_036,MERCH_009,774.48,2026-12-14 02:50:00,2,DEV_USER_036,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,6.8,0,11.7,LOW,Late-night transaction (2:00 hrs)
+TXN0077,USER_015,MERCH_005,783.15,2026-12-14 03:09:00,3,DEV_USER_015,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (3:00 hrs),0,18.3,0,25.3,LOW,First-time beneficiary; Late-night transaction (3:00 hrs)
+TXN0082,USER_043,MERCH_009,2434.78,2026-12-14 03:10:00,3,DEV_USER_043,0,0,Bengaluru,0,0,normal,1,15,LOW,Late-night transaction (3:00 hrs),1,88.3,0,44.3,MEDIUM,Late-night transaction (3:00 hrs)
+TXN0060,USER_021,MERCH_013,1079.56,2026-12-14 03:18:00,3,DEV_USER_021,0,1,Bengaluru,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (3:00 hrs),0,22.6,0,27.0,LOW,First-time beneficiary; Late-night transaction (3:00 hrs)
+TXN0022,USER_004,MERCH_007,2453.95,2026-12-14 03:21:00,3,DEV_USER_004,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,39.0,0,24.6,LOW,Late-night transaction (3:00 hrs)
+TXN0361,USER_035,MERCH_023,391.35,2026-12-14 05:14:00,5,DEV_USER_035,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,2.5,0,1.0,LOW,Normal behavior
+TXN0130,USER_043,MERCH_030,1755.23,2026-12-14 05:48:00,5,DEV_USER_043,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,19.6,0,7.8,LOW,Normal behavior
+TXN0277,USER_034,MERCH_017,561.48,2026-12-14 06:35:00,6,DEV_USER_034,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,17.5,0,16.0,LOW,First-time beneficiary
+TXN0461,USER_049,UNKNOWN_818,75693.33,2026-12-14 08:17:00,8,NEW_DEV_461,1,1,Bengaluru,1,1,account_takeover,0,90,HIGH,"Amount ₹75,693 is >5x user avg (₹6,893); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)",1,60.4,0,78.2,HIGH,"Amount ₹75,693 is >5x user avg (₹6,893); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)"
+TXN0445,USER_025,UNKNOWN_290,55236.42,2026-12-14 12:08:00,12,NEW_DEV_445,1,1,Hyderabad,1,1,account_takeover,0,90,HIGH,"Amount ₹55,236 is >5x user avg (₹10,610); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,71.5,0,82.6,HIGH,"Amount ₹55,236 is >5x user avg (₹10,610); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0144,USER_015,MERCH_025,816.23,2026-12-14 16:20:00,16,DEV_USER_015,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,19.2,0,16.7,LOW,First-time beneficiary
+TXN0057,USER_003,MERCH_035,903.27,2026-12-14 16:33:00,16,DEV_USER_003,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,4.5,0,1.8,LOW,Normal behavior
+TXN0172,USER_042,MERCH_003,377.96,2026-12-14 17:08:00,17,DEV_USER_042,0,0,Delhi,0,0,normal,0,0,LOW,Normal behavior,0,3.7,0,1.5,LOW,Normal behavior
+TXN0267,USER_006,MERCH_012,1340.9,2026-12-14 17:27:00,17,DEV_USER_006,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,4.7,0,1.9,LOW,Normal behavior
+TXN0058,USER_024,MERCH_040,2266.2,2026-12-14 17:42:00,17,DEV_USER_024,0,0,Delhi,0,0,normal,0,0,LOW,Normal behavior,0,26.7,0,10.7,LOW,Normal behavior
+TXN0164,USER_021,MERCH_035,475.32,2026-12-14 18:12:00,18,DEV_USER_021,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,0.0,0,0.0,LOW,Normal behavior
+TXN0269,USER_039,MERCH_029,1445.9,2026-12-14 18:44:00,18,DEV_USER_039,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,2.9,0,1.2,LOW,Normal behavior
+TXN0355,USER_003,MERCH_004,211.67,2026-12-14 21:44:00,21,DEV_USER_003,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,14.9,0,6.0,LOW,Normal behavior
+TXN0140,USER_050,MERCH_018,1014.88,2026-12-14 21:59:00,21,DEV_USER_050,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,5.2,0,2.1,LOW,Normal behavior
+TXN0021,USER_023,MERCH_004,2783.0,2026-12-14 22:29:00,22,DEV_USER_023,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,47.9,0,19.2,LOW,Normal behavior
+TXN0411,USER_019,MERCH_036,187.47,2026-12-14 22:49:00,22,DEV_USER_019,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,21.9,0,8.8,LOW,Normal behavior
+TXN0296,USER_029,MERCH_039,389.68,2026-12-14 23:29:00,23,DEV_USER_029,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,17.0,0,15.8,LOW,Late-night transaction (23:00 hrs)
+TXN0026,USER_011,MERCH_026,407.75,2026-12-14 23:30:00,23,DEV_USER_011,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,16.1,0,15.4,LOW,Late-night transaction (23:00 hrs)
+TXN0205,USER_029,MERCH_018,619.25,2026-12-14 23:38:00,23,DEV_USER_029,0,0,Hyderabad,0,0,normal,1,15,LOW,Late-night transaction (23:00 hrs),1,81.2,0,41.5,MEDIUM,Late-night transaction (23:00 hrs)
+TXN0234,USER_042,MERCH_020,336.18,2026-12-15 00:23:00,0,DEV_USER_042,0,0,Delhi,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,13.9,0,14.6,LOW,Late-night transaction (0:00 hrs)
+TXN0369,USER_041,MERCH_023,216.27,2026-12-15 00:31:00,0,DEV_USER_041,0,1,Mumbai,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (0:00 hrs),0,42.5,0,35.0,MEDIUM,First-time beneficiary; Late-night transaction (0:00 hrs)
+TXN0212,USER_037,MERCH_027,2212.81,2026-12-15 01:25:00,1,DEV_USER_037,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,35.0,0,23.0,LOW,Late-night transaction (1:00 hrs)
+TXN0363,USER_043,MERCH_002,2658.8,2026-12-15 01:49:00,1,DEV_USER_043,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,49.3,0,28.7,LOW,Late-night transaction (1:00 hrs)
+TXN0424,USER_046,MERCH_039,129.45,2026-12-15 04:24:00,4,DEV_USER_046,0,1,Mumbai,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (4:00 hrs),0,35.8,0,32.3,MEDIUM,First-time beneficiary; Late-night transaction (4:00 hrs)
+TXN0095,USER_001,MERCH_024,137.95,2026-12-15 05:31:00,5,DEV_USER_001,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,32.5,0,22.0,LOW,First-time beneficiary
+TXN0285,USER_050,MERCH_021,281.28,2026-12-15 05:36:00,5,DEV_USER_050,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,10.0,0,4.0,LOW,Normal behavior
+TXN0097,USER_030,MERCH_021,407.73,2026-12-15 05:46:00,5,DEV_USER_030,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,2.1,0,0.8,LOW,Normal behavior
+TXN0482,USER_044,UNKNOWN_870,77761.51,2026-12-15 09:05:00,9,NEW_DEV_482,1,1,Mumbai,1,1,account_takeover,0,90,HIGH,"Amount ₹77,762 is >5x user avg (₹14,106); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",1,59.6,0,77.8,HIGH,"Amount ₹77,762 is >5x user avg (₹14,106); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)"
+TXN0454,USER_047,UNKNOWN_853,84284.3,2026-12-15 12:13:00,12,NEW_DEV_454,1,1,Pune,1,1,account_takeover,0,90,HIGH,"Amount ₹84,284 is >5x user avg (₹10,304); New/unrecognized device; First-time beneficiary; Unusual location (Pune)",1,79.6,0,85.8,HIGH,"Amount ₹84,284 is >5x user avg (₹10,304); New/unrecognized device; First-time beneficiary; Unusual location (Pune)"
+TXN0239,USER_047,MERCH_016,906.55,2026-12-15 16:26:00,16,DEV_USER_047,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,19.0,0,16.6,LOW,First-time beneficiary
+TXN0221,USER_010,MERCH_020,292.85,2026-12-15 17:30:00,17,DEV_USER_010,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,3.3,0,1.3,LOW,Normal behavior
+TXN0146,USER_007,MERCH_001,518.02,2026-12-15 17:33:00,17,DEV_USER_007,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,0.4,0,0.2,LOW,Normal behavior
+TXN0226,USER_004,MERCH_022,2695.61,2026-12-15 17:51:00,17,DEV_USER_004,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,43.0,0,17.2,LOW,Normal behavior
+TXN0071,USER_008,MERCH_034,694.88,2026-12-15 18:51:00,18,DEV_USER_008,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,1.7,0,0.7,LOW,Normal behavior
+TXN0105,USER_023,MERCH_008,1180.87,2026-12-15 20:19:00,20,DEV_USER_023,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,1.2,0,0.5,LOW,Normal behavior
+TXN0203,USER_027,MERCH_021,1314.26,2026-12-15 21:10:00,21,DEV_USER_027,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,4.6,0,1.8,LOW,Normal behavior
+TXN0318,USER_002,MERCH_014,395.89,2026-12-15 21:26:00,21,DEV_USER_002,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,17.2,0,15.9,LOW,First-time beneficiary
+TXN0417,USER_022,MERCH_039,1204.86,2026-12-15 21:27:00,21,DEV_USER_022,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,2.9,0,1.2,LOW,Normal behavior
+TXN0157,USER_005,MERCH_028,320.46,2026-12-15 21:37:00,21,DEV_USER_005,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,6.0,0,2.4,LOW,Normal behavior
+TXN0044,USER_048,MERCH_001,362.49,2026-12-16 00:45:00,0,DEV_USER_048,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,12.5,0,14.0,LOW,Late-night transaction (0:00 hrs)
+TXN0349,USER_034,MERCH_037,992.67,2026-12-16 00:45:00,0,DEV_USER_034,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,16.2,0,15.5,LOW,Late-night transaction (0:00 hrs)
+TXN0072,USER_049,MERCH_033,1945.64,2026-12-16 01:52:00,1,DEV_USER_049,0,1,Mumbai,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (1:00 hrs),0,39.5,0,33.8,MEDIUM,First-time beneficiary; Late-night transaction (1:00 hrs)
+TXN0286,USER_029,MERCH_036,525.18,2026-12-16 02:33:00,2,DEV_USER_029,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,4.7,0,10.9,LOW,Late-night transaction (2:00 hrs)
+TXN0422,USER_047,MERCH_019,1025.68,2026-12-16 03:13:00,3,DEV_USER_047,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,6.3,0,11.5,LOW,Late-night transaction (3:00 hrs)
+TXN0347,USER_010,MERCH_036,261.57,2026-12-16 03:38:00,3,DEV_USER_010,0,1,Hyderabad,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (3:00 hrs),0,27.2,0,28.9,LOW,First-time beneficiary; Late-night transaction (3:00 hrs)
+TXN0038,USER_011,MERCH_040,890.44,2026-12-16 05:34:00,5,DEV_USER_011,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,8.5,0,3.4,LOW,Normal behavior
+TXN0073,USER_036,MERCH_031,1382.93,2026-12-16 06:10:00,6,DEV_USER_036,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,27.8,0,20.1,LOW,First-time beneficiary
+TXN0192,USER_028,MERCH_030,911.51,2026-12-16 06:14:00,6,DEV_USER_028,0,1,Hyderabad,0,0,normal,0,15,LOW,First-time beneficiary,0,19.6,0,16.8,LOW,First-time beneficiary
+TXN0450,USER_029,UNKNOWN_399,54577.85,2026-12-16 09:05:00,9,NEW_DEV_450,1,1,Mumbai,1,1,account_takeover,0,90,HIGH,"Amount ₹54,578 is >5x user avg (₹5,945); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",0,49.0,0,73.6,HIGH,"Amount ₹54,578 is >5x user avg (₹5,945); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)"
+TXN0447,USER_011,UNKNOWN_734,28096.9,2026-12-16 10:08:00,10,NEW_DEV_447,1,1,Delhi,1,1,account_takeover,0,90,HIGH,"Amount ₹28,097 is >5x user avg (₹4,101); New/unrecognized device; First-time beneficiary; Unusual location (Delhi)",0,50.5,0,74.2,HIGH,"Amount ₹28,097 is >5x user avg (₹4,101); New/unrecognized device; First-time beneficiary; Unusual location (Delhi)"
+TXN0491,USER_001,MULE_A,48000.0,2026-12-16 10:10:00,10,MULE_DEV_USER_001,1,1,Mumbai,1,1,mule_ring,0,75,HIGH,"High transaction amount (₹48,000); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",0,44.1,1,87.6,HIGH,"High transaction amount (₹48,000); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai); Suspected mule-account transfer (USER_001 -> MULE_A)"
+TXN0492,USER_005,MULE_A,32000.0,2026-12-16 10:12:00,10,MULE_DEV_USER_005,1,1,Mumbai,1,1,mule_ring,0,75,HIGH,"High transaction amount (₹32,000); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",0,49.9,1,90.0,HIGH,"High transaction amount (₹32,000); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai); Suspected mule-account transfer (USER_005 -> MULE_A)"
+TXN0493,MULE_A,MULE_B,78500.0,2026-12-16 10:15:00,10,MULE_DEV_MULE_A,1,1,Mumbai,1,1,mule_ring,0,75,HIGH,"High transaction amount (₹78,500); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",1,55.1,1,92.0,HIGH,"High transaction amount (₹78,500); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai); Suspected mule-account transfer (MULE_A -> MULE_B)"
+TXN0494,MULE_B,MULE_C,77000.0,2026-12-16 10:18:00,10,MULE_DEV_MULE_B,1,1,Mumbai,1,1,mule_ring,0,75,HIGH,"High transaction amount (₹77,000); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",1,52.1,1,90.8,HIGH,"High transaction amount (₹77,000); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai); Suspected mule-account transfer (MULE_B -> MULE_C)"
+TXN0495,USER_012,MULE_B,25000.0,2026-12-16 10:19:00,10,MULE_DEV_USER_012,1,1,Mumbai,1,1,mule_ring,0,75,HIGH,"High transaction amount (₹25,000); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",1,52.3,1,90.9,HIGH,"High transaction amount (₹25,000); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai); Suspected mule-account transfer (USER_012 -> MULE_B)"
+TXN0496,MULE_C,CASHOUT_99,99000.0,2026-12-16 10:22:00,10,MULE_DEV_MULE_C,1,1,Mumbai,1,1,mule_ring,0,75,HIGH,"High transaction amount (₹99,000); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",1,80.1,1,100.0,HIGH,"High transaction amount (₹99,000); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai); Suspected mule-account transfer (MULE_C -> CASHOUT_99)"
+TXN0452,USER_048,UNKNOWN_374,22924.77,2026-12-16 12:32:00,12,NEW_DEV_452,1,1,Pune,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹22,925); New/unrecognized device; First-time beneficiary; Unusual location (Pune)",1,71.3,0,73.5,HIGH,"High transaction amount (₹22,925); New/unrecognized device; First-time beneficiary; Unusual location (Pune)"
+TXN0441,USER_043,UNKNOWN_725,36938.29,2026-12-16 12:40:00,12,NEW_DEV_441,1,1,Hyderabad,1,1,account_takeover,0,90,HIGH,"Amount ₹36,938 is >5x user avg (₹3,572); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,70.6,0,82.2,HIGH,"Amount ₹36,938 is >5x user avg (₹3,572); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0257,USER_025,MERCH_024,902.33,2026-12-16 16:40:00,16,DEV_USER_025,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,4.5,0,1.8,LOW,Normal behavior
+TXN0086,USER_006,MERCH_023,1235.57,2026-12-16 16:47:00,16,DEV_USER_006,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,8.4,0,3.4,LOW,Normal behavior
+TXN0194,USER_010,MERCH_006,470.49,2026-12-16 17:05:00,17,DEV_USER_010,0,1,Hyderabad,0,0,normal,0,15,LOW,First-time beneficiary,0,12.7,0,14.1,LOW,First-time beneficiary
+TXN0433,USER_023,MERCH_029,2411.94,2026-12-16 17:28:00,17,DEV_USER_023,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,28.2,0,11.3,LOW,Normal behavior
+TXN0128,USER_041,MERCH_022,480.01,2026-12-16 17:30:00,17,DEV_USER_041,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,1.3,0,0.5,LOW,Normal behavior
+TXN0331,USER_022,MERCH_001,1151.81,2026-12-16 17:43:00,17,DEV_USER_022,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,3.9,0,1.6,LOW,Normal behavior
+TXN0112,USER_017,MERCH_032,226.07,2026-12-16 17:52:00,17,DEV_USER_017,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,9.6,0,3.8,LOW,Normal behavior
+TXN0423,USER_027,MERCH_017,1159.28,2026-12-16 18:40:00,18,DEV_USER_027,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,0.0,0,0.0,LOW,Normal behavior
+TXN0335,USER_026,MERCH_019,1964.44,2026-12-16 18:59:00,18,DEV_USER_026,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,16.6,0,6.6,LOW,Normal behavior
+TXN0019,USER_043,MERCH_037,777.61,2026-12-16 19:34:00,19,DEV_USER_043,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,15.5,0,15.2,LOW,First-time beneficiary
+TXN0198,USER_010,MERCH_036,140.55,2026-12-16 19:54:00,19,DEV_USER_010,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,19.7,0,7.9,LOW,Normal behavior
+TXN0107,USER_014,MERCH_034,970.01,2026-12-16 20:46:00,20,DEV_USER_014,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,3.2,0,1.3,LOW,Normal behavior
+TXN0001,USER_042,MERCH_030,1716.96,2026-12-16 22:56:00,22,DEV_USER_042,0,0,Delhi,0,0,normal,0,0,LOW,Normal behavior,0,13.1,0,5.2,LOW,Normal behavior
+TXN0138,USER_027,MERCH_010,1514.22,2026-12-16 23:15:00,23,DEV_USER_027,0,1,Bengaluru,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (23:00 hrs),0,42.1,0,34.8,MEDIUM,First-time beneficiary; Late-night transaction (23:00 hrs)
+TXN0013,USER_009,MERCH_039,895.7,2026-12-17 00:10:00,0,DEV_USER_009,0,1,Mumbai,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (0:00 hrs),0,31.6,0,30.6,MEDIUM,First-time beneficiary; Late-night transaction (0:00 hrs)
+TXN0067,USER_016,MERCH_030,1374.29,2026-12-17 01:54:00,1,DEV_USER_016,0,1,Delhi,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (1:00 hrs),0,35.5,0,32.2,MEDIUM,First-time beneficiary; Late-night transaction (1:00 hrs)
+TXN0133,USER_040,MERCH_014,1933.9,2026-12-17 02:28:00,2,DEV_USER_040,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,21.3,0,17.5,LOW,Late-night transaction (2:00 hrs)
+TXN0102,USER_045,MERCH_002,377.19,2026-12-17 02:45:00,2,DEV_USER_045,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,8.3,0,12.3,LOW,Late-night transaction (2:00 hrs)
+TXN0020,USER_016,MERCH_007,553.99,2026-12-17 04:26:00,4,DEV_USER_016,0,1,Delhi,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (4:00 hrs),0,15.5,0,24.2,LOW,First-time beneficiary; Late-night transaction (4:00 hrs)
+TXN0064,USER_033,MERCH_011,1788.46,2026-12-17 04:57:00,4,DEV_USER_033,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,18.3,0,16.3,LOW,Late-night transaction (4:00 hrs)
+TXN0012,USER_047,MERCH_035,1892.43,2026-12-17 05:04:00,5,DEV_USER_047,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,19.6,0,7.8,LOW,Normal behavior
+TXN0241,USER_020,MERCH_037,264.78,2026-12-17 06:53:00,6,DEV_USER_020,0,1,Delhi,0,0,normal,0,15,LOW,First-time beneficiary,0,25.4,0,19.2,LOW,First-time beneficiary
+TXN0206,USER_049,MERCH_019,1333.21,2026-12-17 17:22:00,17,DEV_USER_049,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,24.4,0,18.8,LOW,First-time beneficiary
+TXN0056,USER_039,MERCH_013,2468.94,2026-12-17 17:24:00,17,DEV_USER_039,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,30.5,0,12.2,LOW,Normal behavior
+TXN0031,USER_004,MERCH_039,946.24,2026-12-17 17:54:00,17,DEV_USER_004,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,3.8,0,1.5,LOW,Normal behavior
+TXN0412,USER_037,MERCH_009,1412.92,2026-12-17 18:43:00,18,DEV_USER_037,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,4.1,0,1.6,LOW,Normal behavior
+TXN0368,USER_010,MERCH_004,228.23,2026-12-17 19:26:00,19,DEV_USER_010,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,10.1,0,4.0,LOW,Normal behavior
+TXN0186,USER_029,MERCH_034,234.73,2026-12-17 19:39:00,19,DEV_USER_029,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,9.3,0,3.7,LOW,Normal behavior
+TXN0330,USER_043,MERCH_007,1012.84,2026-12-17 19:40:00,19,DEV_USER_043,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,19.5,0,16.8,LOW,First-time beneficiary
+TXN0366,USER_009,MERCH_037,1956.4,2026-12-17 20:14:00,20,DEV_USER_009,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,17.0,0,6.8,LOW,Normal behavior
+TXN0115,USER_050,MERCH_020,1138.99,2026-12-17 22:28:00,22,DEV_USER_050,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,29.8,0,20.9,LOW,First-time beneficiary
+TXN0263,USER_020,MERCH_017,499.32,2026-12-17 22:52:00,22,DEV_USER_020,0,0,Delhi,0,0,normal,0,0,LOW,Normal behavior,0,8.1,0,3.2,LOW,Normal behavior
+TXN0352,USER_006,MERCH_009,427.17,2026-12-17 23:51:00,23,DEV_USER_006,0,1,Hyderabad,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (23:00 hrs),0,28.1,0,29.2,LOW,First-time beneficiary; Late-night transaction (23:00 hrs)
+TXN0313,USER_033,MERCH_020,1401.28,2026-12-18 00:31:00,0,DEV_USER_033,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (0:00 hrs),0,38.3,0,33.3,MEDIUM,First-time beneficiary; Late-night transaction (0:00 hrs)
+TXN0228,USER_034,MERCH_019,996.41,2026-12-18 01:10:00,1,DEV_USER_034,0,1,Bengaluru,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (1:00 hrs),0,31.6,0,30.6,MEDIUM,First-time beneficiary; Late-night transaction (1:00 hrs)
+TXN0009,USER_041,MERCH_011,309.09,2026-12-18 01:12:00,1,DEV_USER_041,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,10.3,0,13.1,LOW,Late-night transaction (1:00 hrs)
+TXN0254,USER_041,MERCH_019,804.64,2026-12-18 01:15:00,1,DEV_USER_041,0,1,Mumbai,0,0,normal,1,30,LOW,First-time beneficiary; Late-night transaction (1:00 hrs),1,86.1,0,52.4,MEDIUM,First-time beneficiary; Late-night transaction (1:00 hrs)
+TXN0065,USER_019,MERCH_006,539.48,2026-12-18 02:40:00,2,DEV_USER_019,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,3.6,0,10.4,LOW,Late-night transaction (2:00 hrs)
+TXN0429,USER_015,MERCH_037,654.91,2026-12-18 03:33:00,3,DEV_USER_015,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,5.1,0,11.0,LOW,Late-night transaction (3:00 hrs)
+TXN0165,USER_034,MERCH_017,1820.85,2026-12-18 06:17:00,6,DEV_USER_034,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,32.4,0,22.0,LOW,First-time beneficiary
+TXN0345,USER_026,MERCH_020,2251.75,2026-12-18 06:57:00,6,DEV_USER_026,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,37.9,0,15.2,LOW,Normal behavior
+TXN0453,USER_050,UNKNOWN_878,72582.76,2026-12-18 10:34:00,10,NEW_DEV_453,1,1,Pune,1,1,account_takeover,0,90,HIGH,"Amount ₹72,583 is >5x user avg (₹7,962); New/unrecognized device; First-time beneficiary; Unusual location (Pune)",0,50.2,0,74.1,HIGH,"Amount ₹72,583 is >5x user avg (₹7,962); New/unrecognized device; First-time beneficiary; Unusual location (Pune)"
+TXN0459,USER_023,UNKNOWN_820,52713.8,2026-12-18 10:38:00,10,NEW_DEV_459,1,1,Delhi,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹52,714); New/unrecognized device; First-time beneficiary; Unusual location (Delhi)",0,42.9,0,62.2,HIGH,"High transaction amount (₹52,714); New/unrecognized device; First-time beneficiary; Unusual location (Delhi)"
+TXN0109,USER_046,MERCH_004,116.01,2026-12-18 18:17:00,18,DEV_USER_046,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,20.0,0,8.0,LOW,Normal behavior
+TXN0358,USER_006,MERCH_008,1771.74,2026-12-18 18:41:00,18,DEV_USER_006,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,11.2,0,4.5,LOW,Normal behavior
+TXN0294,USER_041,MERCH_031,1013.23,2026-12-18 20:41:00,20,DEV_USER_041,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,2.7,0,1.1,LOW,Normal behavior
+TXN0039,USER_043,MERCH_009,2020.33,2026-12-18 20:59:00,20,DEV_USER_043,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,20.1,0,8.0,LOW,Normal behavior
+TXN0094,USER_023,MERCH_033,1492.61,2026-12-18 22:42:00,22,DEV_USER_023,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,9.3,0,3.7,LOW,Normal behavior
+TXN0371,USER_012,MERCH_020,1745.58,2026-12-18 23:15:00,23,DEV_USER_012,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,24.7,0,18.9,LOW,Late-night transaction (23:00 hrs)
+TXN0142,USER_029,MERCH_035,513.54,2026-12-18 23:22:00,23,DEV_USER_029,0,1,Hyderabad,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (23:00 hrs),0,29.7,0,29.9,LOW,First-time beneficiary; Late-night transaction (23:00 hrs)
+TXN0132,USER_043,MERCH_034,594.84,2026-12-18 23:26:00,23,DEV_USER_043,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,14.1,0,14.6,LOW,Late-night transaction (23:00 hrs)
+TXN0124,USER_033,MERCH_003,432.44,2026-12-18 23:28:00,23,DEV_USER_033,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (23:00 hrs),0,28.0,0,29.2,LOW,First-time beneficiary; Late-night transaction (23:00 hrs)
+TXN0104,USER_031,MERCH_036,790.01,2026-12-19 00:22:00,0,DEV_USER_031,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,10.7,0,13.3,LOW,Late-night transaction (0:00 hrs)
+TXN0409,USER_036,MERCH_006,444.48,2026-12-19 00:26:00,0,DEV_USER_036,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,8.7,0,12.5,LOW,Late-night transaction (0:00 hrs)
+TXN0426,USER_024,MERCH_007,2253.32,2026-12-19 01:40:00,1,DEV_USER_024,0,0,Delhi,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,36.3,0,23.5,LOW,Late-night transaction (1:00 hrs)
+TXN0386,USER_012,MERCH_005,1204.28,2026-12-19 02:03:00,2,DEV_USER_012,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,10.4,0,13.2,LOW,Late-night transaction (2:00 hrs)
+TXN0028,USER_028,MERCH_013,1019.71,2026-12-19 02:45:00,2,DEV_USER_028,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,6.8,0,11.7,LOW,Late-night transaction (2:00 hrs)
+TXN0210,USER_025,MERCH_023,1076.65,2026-12-19 03:14:00,3,DEV_USER_025,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,7.6,0,12.0,LOW,Late-night transaction (3:00 hrs)
+TXN0251,USER_010,MERCH_008,331.86,2026-12-19 03:38:00,3,DEV_USER_010,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,7.6,0,12.0,LOW,Late-night transaction (3:00 hrs)
+TXN0348,USER_049,MERCH_016,2170.69,2026-12-19 04:42:00,4,DEV_USER_049,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,28.7,0,20.5,LOW,Late-night transaction (4:00 hrs)
+TXN0014,USER_014,MERCH_020,1093.2,2026-12-19 04:46:00,4,DEV_USER_014,0,1,Hyderabad,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (4:00 hrs),0,22.9,0,27.2,LOW,First-time beneficiary; Late-night transaction (4:00 hrs)
+TXN0062,USER_026,MERCH_014,1043.02,2026-12-19 05:00:00,5,DEV_USER_026,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,21.0,0,17.4,LOW,First-time beneficiary
+TXN0350,USER_004,MERCH_035,986.29,2026-12-19 06:32:00,6,DEV_USER_004,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,16.5,0,6.6,LOW,Normal behavior
+TXN0442,USER_026,UNKNOWN_732,39638.94,2026-12-19 08:22:00,8,NEW_DEV_442,1,1,Hyderabad,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹39,639); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,54.0,0,66.6,HIGH,"High transaction amount (₹39,639); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0466,USER_021,UNKNOWN_848,69189.47,2026-12-19 08:55:00,8,NEW_DEV_466,1,1,Pune,1,1,account_takeover,0,90,HIGH,"Amount ₹69,189 is >5x user avg (₹10,643); New/unrecognized device; First-time beneficiary; Unusual location (Pune)",1,58.5,0,77.4,HIGH,"Amount ₹69,189 is >5x user avg (₹10,643); New/unrecognized device; First-time beneficiary; Unusual location (Pune)"
+TXN0476,USER_009,UNKNOWN_108,62598.79,2026-12-19 09:33:00,9,NEW_DEV_476,1,1,Pune,1,1,account_takeover,0,90,HIGH,"Amount ₹62,599 is >5x user avg (₹11,235); New/unrecognized device; First-time beneficiary; Unusual location (Pune)",0,49.4,0,73.8,HIGH,"Amount ₹62,599 is >5x user avg (₹11,235); New/unrecognized device; First-time beneficiary; Unusual location (Pune)"
+TXN0353,USER_030,MERCH_020,340.79,2026-12-19 16:35:00,16,DEV_USER_030,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,5.3,0,2.1,LOW,Normal behavior
+TXN0091,USER_007,MERCH_025,238.83,2026-12-19 16:59:00,16,DEV_USER_007,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,24.0,0,18.6,LOW,First-time beneficiary
+TXN0291,USER_038,MERCH_039,2173.02,2026-12-19 18:10:00,18,DEV_USER_038,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,24.3,0,9.7,LOW,Normal behavior
+TXN0155,USER_032,MERCH_017,719.99,2026-12-19 18:14:00,18,DEV_USER_032,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,14.0,0,14.6,LOW,First-time beneficiary
+TXN0068,USER_041,MERCH_032,785.21,2026-12-19 19:45:00,19,DEV_USER_041,0,1,Mumbai,0,0,normal,0,15,LOW,First-time beneficiary,0,16.0,0,15.4,LOW,First-time beneficiary
+TXN0159,USER_025,MERCH_019,762.4,2026-12-19 21:36:00,21,DEV_USER_025,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,3.2,0,1.3,LOW,Normal behavior
+TXN0030,USER_004,MERCH_034,2745.3,2026-12-19 23:32:00,23,DEV_USER_004,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,49.5,0,28.8,LOW,Late-night transaction (23:00 hrs)
+TXN0224,USER_030,MERCH_003,483.07,2026-12-20 00:50:00,0,DEV_USER_030,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (0:00 hrs),0,28.5,0,29.4,LOW,First-time beneficiary; Late-night transaction (0:00 hrs)
+TXN0116,USER_020,MERCH_007,544.07,2026-12-20 01:03:00,1,DEV_USER_020,0,0,Delhi,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,2.6,0,10.0,LOW,Late-night transaction (1:00 hrs)
+TXN0083,USER_026,MERCH_028,470.1,2026-12-20 01:42:00,1,DEV_USER_026,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,2.6,0,10.0,LOW,Late-night transaction (1:00 hrs)
+TXN0220,USER_044,MERCH_021,1244.08,2026-12-20 02:40:00,2,DEV_USER_044,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,9.8,0,12.9,LOW,Late-night transaction (2:00 hrs)
+TXN0079,USER_025,MERCH_037,1624.73,2026-12-20 03:01:00,3,DEV_USER_025,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (3:00 hrs),0,31.0,0,30.4,MEDIUM,First-time beneficiary; Late-night transaction (3:00 hrs)
+TXN0259,USER_050,MERCH_003,547.16,2026-12-20 03:48:00,3,DEV_USER_050,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,2.7,0,10.1,LOW,Late-night transaction (3:00 hrs)
+TXN0457,USER_048,UNKNOWN_269,75273.41,2026-12-20 07:22:00,7,NEW_DEV_457,1,1,Hyderabad,1,1,account_takeover,0,90,HIGH,"Amount ₹75,273 is >5x user avg (₹14,281); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,70.0,0,82.0,HIGH,"Amount ₹75,273 is >5x user avg (₹14,281); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0483,USER_008,UNKNOWN_422,39607.49,2026-12-20 07:24:00,7,NEW_DEV_483,1,1,Hyderabad,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹39,607); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,58.2,0,68.3,HIGH,"High transaction amount (₹39,607); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0033,USER_038,MERCH_038,713.56,2026-12-20 16:39:00,16,DEV_USER_038,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,4.3,0,1.7,LOW,Normal behavior
+TXN0250,USER_029,MERCH_017,269.31,2026-12-20 16:57:00,16,DEV_USER_029,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,7.6,0,3.0,LOW,Normal behavior
+TXN0189,USER_021,MERCH_040,466.78,2026-12-20 18:04:00,18,DEV_USER_021,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,0.4,0,0.2,LOW,Normal behavior
+TXN0243,USER_013,MERCH_031,789.08,2026-12-20 18:55:00,18,DEV_USER_013,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,1.3,0,0.5,LOW,Normal behavior
+TXN0197,USER_019,MERCH_033,199.92,2026-12-20 20:22:00,20,DEV_USER_019,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,12.8,0,5.1,LOW,Normal behavior
+TXN0278,USER_014,MERCH_032,1371.59,2026-12-20 20:44:00,20,DEV_USER_014,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,4.0,0,1.6,LOW,Normal behavior
+TXN0405,USER_006,MERCH_005,746.02,2026-12-20 20:51:00,20,DEV_USER_006,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,1.4,0,0.6,LOW,Normal behavior
+TXN0255,USER_001,MERCH_012,347.95,2026-12-20 21:15:00,21,DEV_USER_001,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,5.4,0,2.2,LOW,Normal behavior
+TXN0300,USER_025,MERCH_011,1787.63,2026-12-20 22:15:00,22,DEV_USER_025,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,15.5,0,6.2,LOW,Normal behavior
+TXN0055,USER_007,MERCH_021,433.17,2026-12-20 22:22:00,22,DEV_USER_007,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,24.7,0,18.9,LOW,First-time beneficiary
+TXN0190,USER_025,MERCH_039,1005.09,2026-12-21 00:18:00,0,DEV_USER_025,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (0:00 hrs),0,34.4,0,31.8,MEDIUM,First-time beneficiary; Late-night transaction (0:00 hrs)
+TXN0139,USER_013,MERCH_005,1892.6,2026-12-21 00:47:00,0,DEV_USER_013,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,30.3,0,21.1,LOW,Late-night transaction (0:00 hrs)
+TXN0375,USER_025,MERCH_013,1650.69,2026-12-21 01:02:00,1,DEV_USER_025,0,0,Pune,0,0,normal,1,15,LOW,Late-night transaction (1:00 hrs),1,88.8,0,44.5,MEDIUM,Late-night transaction (1:00 hrs)
+TXN0036,USER_030,MERCH_014,140.59,2026-12-21 01:06:00,1,DEV_USER_030,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,25.5,0,19.2,LOW,Late-night transaction (1:00 hrs)
+TXN0063,USER_038,MERCH_029,1682.75,2026-12-21 02:20:00,2,DEV_USER_038,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,16.6,0,15.6,LOW,Late-night transaction (2:00 hrs)
+TXN0272,USER_010,MERCH_009,291.01,2026-12-21 02:50:00,2,DEV_USER_010,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,13.1,0,14.2,LOW,Late-night transaction (2:00 hrs)
+TXN0090,USER_039,MERCH_011,706.28,2026-12-21 03:45:00,3,DEV_USER_039,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,6.0,0,11.4,LOW,Late-night transaction (3:00 hrs)
+TXN0367,USER_037,MERCH_016,2477.72,2026-12-21 04:43:00,4,DEV_USER_037,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,39.8,0,24.9,LOW,Late-night transaction (4:00 hrs)
+TXN0340,USER_012,MERCH_028,1824.93,2026-12-21 05:40:00,5,DEV_USER_012,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,19.0,0,7.6,LOW,Normal behavior
+TXN0438,USER_002,MERCH_028,731.75,2026-12-21 06:12:00,6,DEV_USER_002,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,17.4,0,16.0,LOW,First-time beneficiary
+TXN0319,USER_033,MERCH_004,1654.28,2026-12-21 06:30:00,6,DEV_USER_033,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,21.7,0,8.7,LOW,Normal behavior
+TXN0311,USER_010,MERCH_040,154.94,2026-12-21 06:32:00,6,DEV_USER_010,0,0,Hyderabad,0,0,normal,0,0,LOW,Normal behavior,0,28.5,0,11.4,LOW,Normal behavior
+TXN0474,USER_026,UNKNOWN_539,63960.9,2026-12-21 10:46:00,10,NEW_DEV_474,1,1,Bengaluru,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹63,961); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)",0,46.2,0,63.5,HIGH,"High transaction amount (₹63,961); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)"
+TXN0449,USER_033,UNKNOWN_827,62928.77,2026-12-21 11:26:00,11,NEW_DEV_449,1,1,Hyderabad,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹62,929); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)",1,57.0,0,67.8,HIGH,"High transaction amount (₹62,929); New/unrecognized device; First-time beneficiary; Unusual location (Hyderabad)"
+TXN0446,USER_032,UNKNOWN_668,79341.27,2026-12-21 12:44:00,12,NEW_DEV_446,1,1,Bengaluru,1,1,account_takeover,0,75,HIGH,"High transaction amount (₹79,341); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)",1,75.2,0,75.1,HIGH,"High transaction amount (₹79,341); New/unrecognized device; First-time beneficiary; Unusual location (Bengaluru)"
+TXN0187,USER_030,MERCH_026,616.67,2026-12-21 16:03:00,16,DEV_USER_030,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,14.6,0,14.8,LOW,First-time beneficiary
+TXN0202,USER_010,MERCH_014,431.43,2026-12-21 16:05:00,16,DEV_USER_010,0,1,Hyderabad,0,0,normal,0,15,LOW,First-time beneficiary,0,14.3,0,14.7,LOW,First-time beneficiary
+TXN0315,USER_047,MERCH_038,1083.73,2026-12-21 16:38:00,16,DEV_USER_047,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,7.6,0,3.0,LOW,Normal behavior
+TXN0227,USER_033,MERCH_029,690.42,2026-12-21 18:02:00,18,DEV_USER_033,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,13.6,0,14.4,LOW,First-time beneficiary
+TXN0147,USER_027,MERCH_017,1543.51,2026-12-21 18:04:00,18,DEV_USER_027,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,4.2,0,1.7,LOW,Normal behavior
+TXN0437,USER_026,MERCH_028,1739.79,2026-12-21 18:11:00,18,DEV_USER_026,0,1,Pune,0,0,normal,0,15,LOW,First-time beneficiary,0,31.8,0,21.7,LOW,First-time beneficiary
+TXN0145,USER_043,MERCH_009,2725.69,2026-12-21 18:31:00,18,DEV_USER_043,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,42.5,0,17.0,LOW,Normal behavior
+TXN0264,USER_049,MERCH_004,1178.84,2026-12-21 19:18:00,19,DEV_USER_049,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,3.8,0,1.5,LOW,Normal behavior
+TXN0225,USER_037,MERCH_033,1958.58,2026-12-21 19:20:00,19,DEV_USER_037,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,18.0,0,7.2,LOW,Normal behavior
+TXN0035,USER_009,MERCH_005,994.16,2026-12-21 20:29:00,20,DEV_USER_009,0,0,Mumbai,0,0,normal,0,0,LOW,Normal behavior,0,2.9,0,1.2,LOW,Normal behavior
+TXN0290,USER_009,MERCH_033,1412.68,2026-12-21 20:39:00,20,DEV_USER_009,0,0,Mumbai,0,0,normal,1,0,LOW,Normal behavior,1,77.1,0,30.8,MEDIUM,Normal behavior
+TXN0007,USER_050,MERCH_011,507.07,2026-12-21 21:07:00,21,DEV_USER_050,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,17.2,0,15.9,LOW,First-time beneficiary
+TXN0379,USER_035,MERCH_033,403.64,2026-12-21 21:19:00,21,DEV_USER_035,0,1,Bengaluru,0,0,normal,0,15,LOW,First-time beneficiary,0,16.6,0,15.6,LOW,First-time beneficiary
+TXN0273,USER_016,MERCH_037,827.07,2026-12-21 21:23:00,21,DEV_USER_016,0,0,Delhi,0,0,normal,0,0,LOW,Normal behavior,0,4.0,0,1.6,LOW,Normal behavior
+TXN0015,USER_043,MERCH_029,2573.1,2026-12-21 21:28:00,21,DEV_USER_043,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,36.3,0,14.5,LOW,Normal behavior
+TXN0271,USER_043,MERCH_011,1668.62,2026-12-21 22:23:00,22,DEV_USER_043,0,0,Bengaluru,0,0,normal,1,0,LOW,Normal behavior,1,82.8,0,33.1,MEDIUM,Normal behavior
+TXN0219,USER_012,MERCH_038,1587.72,2026-12-21 23:29:00,23,DEV_USER_012,0,1,Hyderabad,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (23:00 hrs),0,43.1,0,35.2,MEDIUM,First-time beneficiary; Late-night transaction (23:00 hrs)
+TXN0415,USER_047,MERCH_030,1311.98,2026-12-21 23:38:00,23,DEV_USER_047,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (23:00 hrs),0,16.9,0,15.8,LOW,Late-night transaction (23:00 hrs)
+TXN0127,USER_034,MERCH_038,844.9,2026-12-21 23:58:00,23,DEV_USER_034,0,1,Bengaluru,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (23:00 hrs),0,31.7,0,30.7,MEDIUM,First-time beneficiary; Late-night transaction (23:00 hrs)
+TXN0337,USER_030,MERCH_009,357.02,2026-12-22 00:33:00,0,DEV_USER_030,0,1,Pune,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (0:00 hrs),0,30.9,0,30.4,MEDIUM,First-time beneficiary; Late-night transaction (0:00 hrs)
+TXN0025,USER_004,MERCH_006,526.69,2026-12-22 00:53:00,0,DEV_USER_004,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (0:00 hrs),0,7.4,0,12.0,LOW,Late-night transaction (0:00 hrs)
+TXN0135,USER_002,MERCH_011,494.87,2026-12-22 01:51:00,1,DEV_USER_002,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (1:00 hrs),0,2.4,0,10.0,LOW,Late-night transaction (1:00 hrs)
+TXN0113,USER_037,MERCH_037,855.75,2026-12-22 02:03:00,2,DEV_USER_037,0,0,Mumbai,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,6.5,0,11.6,LOW,Late-night transaction (2:00 hrs)
+TXN0384,USER_036,MERCH_032,670.21,2026-12-22 02:21:00,2,DEV_USER_036,0,1,Bengaluru,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (2:00 hrs),0,19.4,0,25.8,LOW,First-time beneficiary; Late-night transaction (2:00 hrs)
+TXN0304,USER_039,MERCH_001,1090.75,2026-12-22 02:30:00,2,DEV_USER_039,0,0,Pune,0,0,normal,0,15,LOW,Late-night transaction (2:00 hrs),0,7.7,0,12.1,LOW,Late-night transaction (2:00 hrs)
+TXN0389,USER_040,MERCH_031,1644.88,2026-12-22 02:59:00,2,DEV_USER_040,0,1,Mumbai,0,0,normal,0,30,LOW,First-time beneficiary; Late-night transaction (2:00 hrs),0,34.5,0,31.8,MEDIUM,First-time beneficiary; Late-night transaction (2:00 hrs)
+TXN0149,USER_021,MERCH_035,1372.9,2026-12-22 03:56:00,3,DEV_USER_021,0,0,Bengaluru,0,0,normal,0,15,LOW,Late-night transaction (3:00 hrs),0,14.0,0,14.6,LOW,Late-night transaction (3:00 hrs)
+TXN0322,USER_044,MERCH_031,486.88,2026-12-22 04:44:00,4,DEV_USER_044,0,0,Hyderabad,0,0,normal,0,15,LOW,Late-night transaction (4:00 hrs),0,1.6,0,9.6,LOW,Late-night transaction (4:00 hrs)
+TXN0137,USER_008,MERCH_019,730.15,2026-12-22 05:09:00,5,DEV_USER_008,0,0,Pune,0,0,normal,0,0,LOW,Normal behavior,0,5.1,0,2.0,LOW,Normal behavior
+TXN0332,USER_027,MERCH_031,2486.25,2026-12-22 06:56:00,6,DEV_USER_027,0,0,Bengaluru,0,0,normal,0,0,LOW,Normal behavior,0,45.0,0,18.0,LOW,Normal behavior
+TXN0467,USER_030,UNKNOWN_914,40075.59,2026-12-22 07:44:00,7,NEW_DEV_467,1,1,Mumbai,1,1,account_takeover,0,90,HIGH,"Amount ₹40,076 is >5x user avg (₹2,879); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)",1,59.1,0,77.6,HIGH,"Amount ₹40,076 is >5x user avg (₹2,879); New/unrecognized device; First-time beneficiary; Unusual location (Mumbai)"
